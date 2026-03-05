@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — MedCore</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/contact.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ PAGE HERO ════════════════════════════════════════════════ -->
+<div style="margin-top:70px;background:var(--navy);position:relative;overflow:hidden;padding:80px 0 70px;">
+  <div style="position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&q=80');background-size:cover;background-position:center top;filter:brightness(0.1) saturate(0.3);"></div>
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.05) 1px,transparent 1px);background-size:60px 60px;"></div>
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(13,115,119,.2) 0%,transparent 50%);"></div>
+  <div style="position:absolute;right:-30px;bottom:-20px;font-family:'Cormorant Garamond',serif;font-size:clamp(7rem,15vw,16rem);font-weight:700;line-height:1;color:rgba(255,255,255,.025);pointer-events:none;user-select:none;">CONTACT</div>
+
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="col-lg-7">
+      <div style="display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div style="width:36px;height:1.5px;background:var(--gold);"></div>
+        <span style="font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);">Get In Touch</span>
+      </div>
+      <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,4.2rem);font-weight:700;color:#fff;line-height:1.1;margin-bottom:18px;">
+        Let's Start a <em style="color:var(--gold);font-style:italic;">Conversation</em>
+      </h1>
+      <p style="color:rgba(255,255,255,.5);font-size:1rem;max-width:520px;line-height:1.85;">
+        Our team of clinical specialists and support engineers is ready to help you find the right medical equipment solution, arrange a product demonstration, or schedule a service call.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ QUICK CONTACT STRIP ═════════════════════════════════════ -->
+<div class="quick-strip">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-sm-6 col-lg-4">
+        <a href="tel:+20212345678" class="qs-item">
+          <div class="qs-icon"><i class="bi bi-telephone"></i></div>
+          <div>
+            <div class="qs-lbl">Sales Hotline</div>
+            <div class="qs-val">+20 2 1234 5678</div>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a href="tel:+201001234567" class="qs-item">
+          <div class="qs-icon"><i class="bi bi-tools"></i></div>
+          <div>
+            <div class="qs-lbl">Technical Support 24/7</div>
+            <div class="qs-val">+20 100 123 4567</div>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <a href="mailto:info@medcore.com" class="qs-item">
+          <div class="qs-icon"><i class="bi bi-envelope"></i></div>
+          <div>
+            <div class="qs-lbl">Email Us</div>
+            <div class="qs-val">info@medcore.com</div>
+          </div>
+        </a>
+      </div>
+      <!-- <div class="col-sm-6 col-lg-3">
+        <div class="qs-item">
+          <div class="qs-icon"><i class="bi bi-clock"></i></div>
+          <div>
+            <div class="qs-lbl">Working Hours</div>
+            <div class="qs-val">Sun–Thu, 8AM–5PM</div>
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </div>
+</div>
+
+<!-- ══ MAP ══════════════════════════════════════════════════════ -->
+<section class="map-section mt-5">
+  <div class="container">
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.840!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjgiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sen!2seg!4v1234567890"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      <div class="map-card">
+        <h6>Headquarters</h6>
+        <p>42 Nile Corniche Tower<br/>Floor 12, Cairo 11511<br/>Egypt</p>
+        <a href="https://maps.google.com" target="_blank" class="map-dir-btn">
+          <i class="bi bi-navigation"></i> Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ MAIN CONTACT SECTION ════════════════════════════════════ -->
+<section class="contact-main">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+
+      <!-- ── INFO PANEL ── -->
+      <div class="col-lg-4 reveal-left">
+        <div class="info-panel">
+
+          <div class="ip-eyebrow">Contact Info</div>
+          <h2>We're Here <em>For You</em></h2>
+          <p>Whether you're enquiring about a product, need technical assistance, or want to explore a partnership, reach us through any of the channels below.</p>
+
+          <!-- contact items -->
+          <div class="ip-contact-item">
+            <div class="ip-ci-icon"><i class="bi bi-geo-alt"></i></div>
+            <div>
+              <div class="ip-ci-lbl">Headquarters</div>
+              <div class="ip-ci-val">42 Nile Corniche Tower, Floor 12<br/>Cairo, Egypt 11511</div>
+            </div>
+          </div>
+
+          <div class="ip-contact-item">
+            <div class="ip-ci-icon"><i class="bi bi-telephone"></i></div>
+            <div>
+              <div class="ip-ci-lbl">Phone Numbers</div>
+              <div class="ip-ci-val">
+                <a href="tel:+20212345678">+20 2 1234 5678</a><br/>
+                <a href="tel:+201001234567">+20 100 123 4567</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ip-contact-item">
+            <div class="ip-ci-icon"><i class="bi bi-envelope"></i></div>
+            <div>
+              <div class="ip-ci-lbl">Email</div>
+              <div class="ip-ci-val">
+                <a href="mailto:info@medcore.com">info@medcore.com</a><br/>
+                <a href="mailto:support@medcore.com">support@medcore.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ip-contact-item">
+            <div class="ip-ci-icon"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="ip-ci-lbl">WhatsApp</div>
+              <div class="ip-ci-val"><a href="#">+20 100 123 4567</a></div>
+            </div>
+          </div>
+
+          <hr class="ip-divider"/>
+
+    
+
+        </div>
+      </div>
+
+      <!-- ── FORM PANEL ── -->
+      <div class="col-lg-8 reveal-right">
+        <div class="form-panel">
+
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--navy);margin-bottom:8px;">Send Us a Message</h3>
+          <p style="color:var(--gray-mid);font-size:.88rem;margin-bottom:28px;">Fill in the form below and one of our specialists will respond within one business day.</p>
+
+     
+        
+
+          <!-- ── INQUIRY FORM ── -->
+          <div class="form-section active" id="formInquiry" data-contact-form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="f-label">Full Name <span class="req">*</span></label>
+                <div class="f-input-wrap">
+                  <i class="bi bi-person f-icon"></i>
+                  <input type="text" class="form-control" placeholder="Your first name" required/>
+                </div>
+              </div>
+            
+              <div class="col-md-6">
+                <label class="f-label">Email <span class="req">*</span></label>
+                <div class="f-input-wrap">
+                  <i class="bi bi-envelope f-icon"></i>
+                  <input type="email" class="form-control" placeholder="your@email.com" required/>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="f-label">Phone</label>
+                <div class="f-input-wrap">
+                  <i class="bi bi-telephone f-icon"></i>
+                  <input type="tel" class="form-control" placeholder="+20 ..."/>
+                </div>
+              </div>
+              
+              <div class="col-md-6">
+                <label class="f-label">Subject <span class="req">*</span></label>
+                <select class="form-select" required>
+                  <option value="">Select a subject…</option>
+                  <option>Equipment Inquiry</option>
+                  <option>Product Demo Request</option>
+                  <option>Partnership Opportunity</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="f-label">Message <span class="req">*</span></label>
+                <textarea class="form-control" rows="5" placeholder="Tell us about your requirements…" required></textarea>
+              </div>
+              <div class="col-12 d-flex justify-content-center pt-3">
+                <button class="btn-contact-submit " data-submit-btn>
+                  <span>Send Message</span>
+                  <i class="bi bi-send"></i>
+                </button>
+              </div>
+            </div>
+            <!-- success state -->
+            <div class="form-success">
+              <div class="success-ring"><i class="bi bi-check-lg"></i></div>
+              <h4>Message Sent!</h4>
+              <p>Thank you for reaching out. A member of our team will contact you within one business day.</p>
+            </div>
+          </div>
+
+     
+        </div><!-- /.form-panel -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc">Advanced medical solutions connecting healthcare providers with world-class technology since 1999.</p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Company</div><a href="about.html" class="footer-link">About Us</a><a href="equipment.html" class="footer-link">Equipment</a><a href="partners.html" class="footer-link">Partners</a><a href="contact.html" class="footer-link">Contact</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Services</div><a href="#" class="footer-link">Installation</a><a href="#" class="footer-link">Maintenance</a><a href="#" class="footer-link">Training</a><a href="#" class="footer-link">Consulting</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Equipment</div><a href="equipment.html" class="footer-link">Imaging</a><a href="equipment.html" class="footer-link">Surgical</a><a href="equipment.html" class="footer-link">Monitoring</a><a href="equipment.html" class="footer-link">Critical Care</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Legal</div><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Use</a><a href="#" class="footer-link">Certifications</a></div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between">
+      <p class="footer-copy mb-0">© 2024 MedCore Medical Solutions. All rights reserved.</p>
+      <p class="footer-copy mb-0">Registered Medical Device Distributor · ISO 13485:2016</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact.js"></script>
+</body>
+</html>

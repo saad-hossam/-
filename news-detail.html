@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News — MedCore</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- MedCore Styles -->
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/news.css"/>
+
+  <style>
+    /* Detail page extra: hero background image */
+    .detail-hero-bg {
+      position: absolute; inset: 0;
+      background-size: cover; background-position: center;
+      filter: brightness(0.25) saturate(0.6);
+    }
+    .lbImg-wrap { transition: opacity 0.15s ease; }
+    #lbImg { transition: opacity 0.15s ease; width: 100%; max-height: 85vh; object-fit: contain; border-radius: 6px; }
+    /* Video modal */
+    #videoModal {
+      position: fixed; inset: 0; z-index: 9998;
+      background: rgba(5,12,22,0.92); backdrop-filter: blur(8px);
+      display: none; align-items: center; justify-content: center; padding: 30px;
+    }
+    .vm-inner {
+      position: relative; width: 100%; max-width: 960px;
+    }
+    .vm-inner iframe {
+      width: 100%; aspect-ratio: 16/9; border: none; border-radius: 8px;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+    }
+    .vm-close {
+      position: absolute; top: -50px; right: 0;
+      width: 40px; height: 40px; background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: white; cursor: pointer; transition: background 0.2s;
+    }
+    .vm-close:hover { background: rgba(255,255,255,0.2); }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════
+     DETAIL HERO
+══════════════════════════════════════════════════ -->
+<div class="detail-hero">
+  <div class="detail-hero-bg" id="detailHeroBg"></div>
+  <div class="container">
+    <div class="detail-hero-inner" id="newsDetailRoot">
+
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb" style="background:none;padding:0;margin:0;">
+          <li class="breadcrumb-item">
+            <a href="index.html" style="color:var(--gold);text-decoration:none;font-size:.82rem">Home</a>
+          </li>
+          <li class="breadcrumb-item" style="color:rgba(255,255,255,.3);font-size:.82rem">
+            <a href="index.html#news" style="color:rgba(255,255,255,.4);text-decoration:none">News</a>
+          </li>
+          <li class="breadcrumb-item active" style="color:rgba(255,255,255,.3);font-size:.82rem">Article</li>
+        </ol>
+      </nav>
+
+      <span class="detail-cat-badge" id="detailCat">Category</span>
+      <h1 id="detailTitle">Loading…</h1>
+
+      <div class="detail-hero-meta mt-3">
+        <div class="dhm-item"><i class="bi bi-calendar3"></i><span id="detailDate"></span></div>
+        <div class="dhm-dot"></div>
+        <div class="dhm-item"><i class="bi bi-eye"></i><span id="detailViews"></span></div>
+        <div class="dhm-dot"></div>
+        <div class="dhm-item"><i class="bi bi-clock"></i><span id="detailRead"></span></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     MAIN CONTENT
+══════════════════════════════════════════════════ -->
+<div class="detail-main">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- ── ARTICLE COLUMN ── -->
+      <div class="col-lg-8">
+        <div class="detail-article">
+
+          <!-- Video (top) -->
+          <div id="detailVideo"></div>
+
+          <!-- Article body -->
+          <div class="detail-article-body">
+            <div id="detailBody"></div>
+          </div>
+
+          <!-- Photo gallery -->
+          <div id="detailGallery"></div>
+
+          <!-- Videos -->
+          <div id="detailVideos"></div>
+
+          <!-- Tags + Share -->
+          <div class="detail-tags-share">
+            <div class="detail-tags" id="detailTags"></div>
+            <div class="share-row">
+              <span>Share</span>
+              <button class="share-btn" onclick="shareNews('facebook')" title="Facebook"><i class="bi bi-facebook"></i></button>
+              <button class="share-btn" onclick="shareNews('twitter')"  title="Twitter"><i class="bi bi-twitter-x"></i></button>
+              <button class="share-btn" onclick="shareNews('linkedin')" title="LinkedIn"><i class="bi bi-linkedin"></i></button>
+              <button class="share-btn" onclick="shareNews('copy')"     title="Copy link"><i class="bi bi-link-45deg"></i></button>
+            </div>
+          </div>
+
+        </div><!-- /.detail-article -->
+      </div><!-- /.col-lg-8 -->
+
+
+      <!-- ── SIDEBAR ── -->
+      <div class="col-lg-4">
+        <div class="detail-sidebar">
+
+          <!-- Related articles -->
+          <div class="sidebar-widget">
+            <div class="widget-header">
+              <i class="bi bi-collection"></i>
+              <span>Related Articles</span>
+            </div>
+            <div id="relatedList"></div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="sidebar-widget">
+            <div class="newsletter-widget">
+              <h6>Stay Updated</h6>
+              <p>Get the latest medical technology news and product updates delivered to your inbox.</p>
+              <div class="newsletter-input">
+                <input type="email" placeholder="Your email address"/>
+                <button><i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="sidebar-widget">
+            <div class="widget-header">
+              <i class="bi bi-lightning"></i>
+              <span>Quick Links</span>
+            </div>
+            <div style="padding:16px 20px;">
+              <a href="equipment.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
+                <i class="bi bi-cpu" style="color:var(--teal)"></i> Browse Equipment Catalog
+              </a>
+              <a href="about.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
+                <i class="bi bi-building" style="color:var(--teal)"></i> About MedCore
+              </a>
+              <a href="partners.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
+                <i class="bi bi-people" style="color:var(--teal)"></i> Our Partners
+              </a>
+              <a href="contact.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
+                <i class="bi bi-envelope" style="color:var(--teal)"></i> Contact Us
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /.col-lg-4 -->
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc" data-i18n="footer.desc">
+          Advanced medical solutions connecting healthcare providers with world-class technology since 1999.
+        </p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.company">Company</div>
+        <a href="about.html"       class="footer-link">About</a>
+        <a href="equipment.html"   class="footer-link">Equipment</a>
+        <a href="partners.html"    class="footer-link">Partners</a>
+        <a href="index.html#news"  class="footer-link">News</a>
+        <a href="contact.html"     class="footer-link">Contact Us</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.services">Services</div>
+        <a href="#" class="footer-link">Installation</a>
+        <a href="#" class="footer-link">Maintenance</a>
+        <a href="#" class="footer-link">Training</a>
+        <a href="#" class="footer-link">Consulting</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.equipment">Equipment</div>
+        <a href="equipment.html" class="footer-link">Imaging</a>
+        <a href="equipment.html" class="footer-link">Surgical</a>
+        <a href="equipment.html" class="footer-link">Monitoring</a>
+        <a href="equipment.html" class="footer-link">Critical Care</a>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.legal">Legal</div>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Use</a>
+        <a href="#" class="footer-link">Certifications</a>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="footer-copy mb-0" data-i18n="footer.copy">© 2024 MedCore Medical Solutions. All rights reserved.</p>
+      <p class="footer-copy mb-0" data-i18n="footer.reg">Registered Medical Device Distributor · ISO 13485:2016</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════
+     LIGHTBOX
+══════════════════════════════════════════════════ -->
+<div class="lightbox-overlay" id="lightbox" onclick="lbClose()">
+  <button class="lb-close" onclick="lbClose()"><i class="bi bi-x"></i></button>
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button class="lb-prev" onclick="lbPrev(event)"><i class="bi bi-chevron-left"></i></button>
+    <img id="lbImg" src="" alt="Gallery image" style="transition:opacity .15s ease"/>
+    <button class="lb-next" onclick="lbNext(event)"><i class="bi bi-chevron-right"></i></button>
+  </div>
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     VIDEO MODAL
+══════════════════════════════════════════════════ -->
+<div id="videoModal" onclick="closeVideoModal()">
+  <div class="vm-inner" onclick="event.stopPropagation()">
+    <button class="vm-close" onclick="closeVideoModal()"><i class="bi bi-x"></i></button>
+    <iframe id="videoFrame" src="" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/news.js"></script>
+
+</body>
+</html>

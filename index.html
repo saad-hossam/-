@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MedCore — Advanced Medical Solutions</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- MedCore Styles -->
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/index.css"/>
+  <link rel="stylesheet" href="assets/css/news.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════
+     HERO SLIDER
+══════════════════════════════════════════════════ -->
+<div style="margin-top:70px">
+  <div id="mainCarousel" class="carousel slide carousel-fade"
+       data-bs-ride="carousel" data-bs-interval="5500">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active slide slide-1">
+        <div class="slide-bg"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <div class="container">
+            <div class="col-lg-7">
+              <span class="slide-tag" data-i18n="slide1.tag">Advanced Healthcare Technology</span>
+              <h1 class="slide-title" data-i18n="slide1.title">
+                Precision Medicine for <em>Tomorrow's</em> World
+              </h1>
+              <p class="slide-sub" data-i18n="slide1.sub">
+                Delivering cutting-edge medical equipment and solutions to hospitals and clinics
+                across the region with unmatched clinical expertise.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="equipment.html" class="btn-med" data-i18n="slide1.btn1">Explore Equipment</a>
+                <a href="about.html"     class="btn-out" data-i18n="slide1.btn2">Our Story</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item slide slide-2">
+        <div class="slide-bg"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <div class="container">
+            <div class="col-lg-7">
+              <span class="slide-tag" data-i18n="slide2.tag">Diagnostic Excellence</span>
+              <h1 class="slide-title" data-i18n="slide2.title">
+                State-of-the-Art <em>Diagnostic</em> Imaging
+              </h1>
+              <p class="slide-sub" data-i18n="slide2.sub">
+                Our imaging solutions provide unprecedented clarity, enabling faster and more
+                accurate diagnoses for better patient outcomes.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="equipment.html" class="btn-med" data-i18n="slide2.btn1">View Equipment</a>
+                <a href="contact.html"   class="btn-out" data-i18n="slide2.btn2">Request Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item slide slide-3">
+        <div class="slide-bg"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <div class="container">
+            <div class="col-lg-7">
+              <span class="slide-tag" data-i18n="slide3.tag">Trusted Global Partners</span>
+              <h1 class="slide-title" data-i18n="slide3.title">
+                Partnering with the <em>World's Best</em> Medical Brands
+              </h1>
+              <p class="slide-sub" data-i18n="slide3.sub">
+                Exclusive distribution agreements with leading global manufacturers ensure you
+                receive only the highest quality medical technology.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="partners.html" class="btn-med" data-i18n="slide3.btn1">Our Partners</a>
+                <a href="contact.html"  class="btn-out" data-i18n="slide3.btn2">Get In Touch</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.carousel-inner -->
+
+    <button class="carousel-control-prev" type="button"
+            data-bs-target="#mainCarousel" data-bs-slide="prev">
+      <i class="bi bi-chevron-left" style="color:#fff;font-size:1.1rem"></i>
+    </button>
+    <button class="carousel-control-next" type="button"
+            data-bs-target="#mainCarousel" data-bs-slide="next">
+      <i class="bi bi-chevron-right" style="color:#fff;font-size:1.1rem"></i>
+    </button>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     STATS BAR
+══════════════════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="25">0</div>
+        <div class="stat-label" data-i18n="stat.years">Years of Excellence</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="1200">0</div>
+        <div class="stat-label" data-i18n="stat.hospitals">Hospitals Served</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="48">0</div>
+        <div class="stat-label" data-i18n="stat.partners">Global Partners</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="99">0</div>
+        <div class="stat-label" data-i18n="stat.satisfaction">% Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Image -->
+      <div class="col-lg-6 fade-up">
+        <div class="position-relative pe-lg-3">
+          <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80"
+               alt="About MedCore" class="about-img"/>
+          <div class="about-badge">
+            <div class="about-badge-num">25+</div>
+            <div class="about-badge-txt" data-i18n="about.badge">Years of<br/>Medical Excellence</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="col-lg-6 fade-up d2" style="padding-top:2rem">
+        <span class="section-label" data-i18n="about.label">About MedCore</span>
+        <h2 class="section-title" data-i18n="about.title">
+          Advancing Healthcare Through <span>Innovation</span>
+        </h2>
+        <div class="section-line"></div>
+        <p class="section-desc mb-4" data-i18n="about.desc">
+          MedCore has been at the forefront of medical technology distribution and services since
+          1999. We bridge the gap between world-class medical innovation and healthcare providers
+          who need it most.
+        </p>
+
+        <div class="about-feature">
+          <div class="about-feature-icon"><i class="bi bi-patch-check"></i></div>
+          <div class="about-feature-txt">
+            <h6 data-i18n="about.f1.title">ISO Certified Operations</h6>
+            <p data-i18n="about.f1.desc">All our processes meet international quality standards for medical device distribution.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon"><i class="bi bi-headset"></i></div>
+          <div class="about-feature-txt">
+            <h6 data-i18n="about.f2.title">24/7 Technical Support</h6>
+            <p data-i18n="about.f2.desc">Dedicated engineers available around the clock for maintenance and critical support.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon"><i class="bi bi-globe2"></i></div>
+          <div class="about-feature-txt">
+            <h6 data-i18n="about.f3.title">Global Reach, Local Expertise</h6>
+            <p data-i18n="about.f3.desc">International partnerships combined with deep regional market knowledge.</p>
+          </div>
+        </div>
+
+        <a href="about.html" class="btn-med mt-3" data-i18n="about.btn">Discover Our Story</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     EQUIPMENT
+══════════════════════════════════════════════════ -->
+<section id="equipment">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label" data-i18n="equip.label">Our Equipment</span>
+      <h2 class="section-title" data-i18n="equip.title">Advanced Medical <span>Technology</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-desc mx-auto" data-i18n="equip.desc">
+        From diagnostic imaging to surgical systems, we provide the full spectrum of medical
+        equipment your facility needs.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 fade-up d1">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=600&q=80" alt="MRI"/>
+            <span class="equip-card-badge">Imaging</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>3T MRI Scanner</h5>
+            <p>Ultra-high-field 3 Tesla magnetic resonance imaging with AI-assisted diagnostics and whisper-quiet operation.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up d2">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80" alt="Surgery"/>
+            <span class="equip-card-badge">Surgical</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>Robotic Surgery System</h5>
+            <p>Minimally invasive robotic platform offering surgeons enhanced precision, control, and 3D visualization.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up d3">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80" alt="Monitor"/>
+            <span class="equip-card-badge">Monitoring</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>ICU Patient Monitor</h5>
+            <p>Multi-parameter critical care monitoring with real-time analytics, alarm intelligence, and EHR integration.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up d1">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80" alt="CT"/>
+            <span class="equip-card-badge">Imaging</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>128-Slice CT Scanner</h5>
+            <p>High-resolution computed tomography with ultra-fast scanning speeds and low-dose radiation protocols.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up d2">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=600&q=80" alt="Ultrasound"/>
+            <span class="equip-card-badge">Diagnostic</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>4D Ultrasound System</h5>
+            <p>Premium real-time 4D imaging with advanced transducer technology for obstetrics, cardiology, and more.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up d3">
+        <div class="equip-card h-100">
+          <div class="equip-card-img">
+            <img src="https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?w=600&q=80" alt="Ventilator"/>
+            <span class="equip-card-badge">Critical Care</span>
+          </div>
+          <div class="equip-card-body">
+            <h5>Advanced Ventilator System</h5>
+            <p>High-performance ICU ventilator with intelligent modes, lung-protection protocols, and touchscreen control.</p>
+            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5 fade-up">
+      <a href="equipment.html" class="btn-med" data-i18n="equip.btn">View All Equipment</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     NEWS SECTION
+══════════════════════════════════════════════════ -->
+<section id="news">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label">Latest News</span>
+      <h2 class="section-title">Medical <span>Industry</span> Updates</h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-desc mx-auto" style="color:rgba(255,255,255,0.5)">
+        Stay informed with the latest product launches, clinical studies, and industry insights from MedCore and our global partners.
+      </p>
+    </div>
+
+    <!-- JS renders content here -->
+    <div id="newsSectionWrapper" class="fade-up d2"></div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     PARTNERS & TESTIMONIALS
+══════════════════════════════════════════════════ -->
+<section id="partners">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label" data-i18n="partners.label">Our Partners</span>
+      <h2 class="section-title" data-i18n="partners.title">Trusted by <span>Industry Leaders</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-desc mx-auto" data-i18n="partners.desc">
+        We collaborate with globally recognized medical technology companies to bring you the very best.
+      </p>
+    </div>
+
+    <!-- Partner Logos -->
+    <div class="row g-3 justify-content-center mb-5 fade-up">
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-heart-pulse"></i><span>PhilMed</span></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-activity"></i><span>SiemCare</span></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-hospital"></i><span>GEHealth</span></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-capsule"></i><span>Medtrox</span></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-bandaid"></i><span>BioSure</span></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="partner-logo"><i class="bi bi-clipboard2-pulse"></i><span>NovaDx</span></div>
+      </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="row g-4 fade-up">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <blockquote data-i18n="test1.quote">
+            "MedCore transformed our radiology department. Their MRI installation and after-sales support have been exceptional."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DR</div>
+            <div>
+              <div class="testimonial-name" data-i18n="test1.name">Dr. Rania Hassan</div>
+              <div class="testimonial-role" data-i18n="test1.role">Chief Radiologist, Cairo Medical Center</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <blockquote data-i18n="test2.quote">
+            "The team's clinical knowledge is unparalleled. They don't just sell equipment — they provide complete solutions."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AM</div>
+            <div>
+              <div class="testimonial-name" data-i18n="test2.name">Ahmed Mostafa</div>
+              <div class="testimonial-role" data-i18n="test2.role">Hospital Director, Delta Health Group</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <blockquote data-i18n="test3.quote">
+            "Fast delivery, professional installation, and responsive support. MedCore is our only choice for medical technology."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SA</div>
+            <div>
+              <div class="testimonial-name" data-i18n="test3.name">Dr. Sara Al-Amin</div>
+              <div class="testimonial-role" data-i18n="test3.role">ICU Director, National Hospital</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5 fade-up">
+      <a href="partners.html" class="btn-med" data-i18n="partners.btn">Meet All Partners</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Info -->
+      <div class="col-lg-5 fade-up">
+        <span class="section-label" data-i18n="contact.label">Contact Us</span>
+        <h2 class="section-title" data-i18n="contact.title">
+          Let's Start a <span style="color:var(--gold)">Conversation</span>
+        </h2>
+        <div class="section-line"></div>
+        <p class="section-desc mb-5" data-i18n="contact.desc">
+          Whether you need a product demo, technical consultation, or pricing information —
+          we're here to help.
+        </p>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
+          <div class="contact-info-txt">
+            <h6 data-i18n="contact.addr.lbl">Headquarters</h6>
+            <p data-i18n="contact.addr.val">42 Nile Corniche Tower, Floor 12<br/>Cairo, Egypt 11511</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-telephone"></i></div>
+          <div class="contact-info-txt">
+            <h6 data-i18n="contact.phone.lbl">Phone</h6>
+            <p data-i18n="contact.phone.val">+20 2 3456 7890<br/>+20 100 234 5678</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-envelope"></i></div>
+          <div class="contact-info-txt">
+            <h6 data-i18n="contact.email.lbl">Email</h6>
+            <p data-i18n="contact.email.val">info@medcore.com<br/>support@medcore.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-lg-7 fade-up d2">
+        <div class="contact-form">
+          <h5 data-i18n="form.title">Send Us a Message</h5>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" data-i18n="form.fname">First Name</label>
+              <input type="text" class="form-control"
+                     data-i18n-placeholder="form.fname" placeholder="First Name"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" data-i18n="form.lname">Last Name</label>
+              <input type="text" class="form-control"
+                     data-i18n-placeholder="form.lname" placeholder="Last Name"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" data-i18n="form.email">Email Address</label>
+              <input type="email" class="form-control"
+                     data-i18n-placeholder="form.email" placeholder="Email Address"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" data-i18n="form.phone">Phone Number</label>
+              <input type="tel" class="form-control"
+                     data-i18n-placeholder="form.phone" placeholder="Phone Number"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label" data-i18n="form.subject">Subject</label>
+              <select class="form-select">
+                <option value="" data-i18n="form.subject.opt">Select a subject</option>
+                <option data-i18n="form.opt1">Equipment Inquiry</option>
+                <option data-i18n="form.opt2">Request a Demo</option>
+                <option data-i18n="form.opt3">Technical Support</option>
+                <option data-i18n="form.opt4">Partnership</option>
+                <option data-i18n="form.opt5">Other</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" data-i18n="form.message">Message</label>
+              <textarea class="form-control" rows="4"
+                        data-i18n-placeholder="form.message" placeholder="Message"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="button" class="btn-med w-100"
+                      style="padding:1rem;font-size:1rem;text-align:center"
+                      onclick="alert(document.documentElement.lang==='ar'
+                               ? 'شكرًا! سنتواصل معك قريبًا.'
+                               : 'Thank you! We will be in touch shortly.')">
+                <span data-i18n="form.btn">Send Message</span>
+                <i class="bi bi-arrow-right ms-2"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc" data-i18n="footer.desc">
+          Advanced medical solutions connecting healthcare providers with world-class technology since 1999.
+        </p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.company">Company</div>
+        <a href="about.html"     class="footer-link" data-i18n="nav.about">About</a>
+        <a href="equipment.html" class="footer-link" data-i18n="nav.equipment">Equipment</a>
+        <a href="partners.html"  class="footer-link" data-i18n="nav.partners">Partners</a>
+        <a href="contact.html"   class="footer-link" data-i18n="nav.contact">Contact Us</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.services">Services</div>
+        <a href="#" class="footer-link" data-i18n="footer.install">Installation</a>
+        <a href="#" class="footer-link" data-i18n="footer.maint">Maintenance</a>
+        <a href="#" class="footer-link" data-i18n="footer.training">Training</a>
+        <a href="#" class="footer-link" data-i18n="footer.consulting">Consulting</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.equipment">Equipment</div>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.imaging">Imaging</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.surgical">Surgical</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.monitoring">Monitoring</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.critical">Critical Care</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.legal">Legal</div>
+        <a href="#" class="footer-link" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" class="footer-link" data-i18n="footer.terms">Terms of Use</a>
+        <a href="#" class="footer-link" data-i18n="footer.certs">Certifications</a>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider"/>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="footer-copy mb-0" data-i18n="footer.copy">
+        © 2024 MedCore Medical Solutions. All rights reserved.
+      </p>
+      <p class="footer-copy mb-0" data-i18n="footer.reg">
+        Registered Medical Device Distributor · ISO 13485:2016
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/news.js"></script>
+
+</body>
+</html>

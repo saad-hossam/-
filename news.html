@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News & Insights — MedCore</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══ HERO ════════════════════════════════════════════════════ -->
+<div class="ph">
+  <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600&q=80')"></div>
+  <div class="ph-grid"></div>
+  <div class="ph-glow"></div>
+  <div class="ph-deco">NEWS</div>
+  <div class="container">
+    <div class="ph-inner col-lg-7">
+      <div class="ph-eyebrow"><span>News & Insights</span></div>
+      <h1>Medical Industry <em>Updates</em></h1>
+      <p>Product launches, clinical studies, partnership announcements, and industry analysis from MedCore and our global network.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FILTER BAR ══════════════════════════════════════════════ -->
+<div class="filter-bar-sticky">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+      <div class="ftabs" id="newsFilterBar"></div>
+      <div class="d-flex align-items-center gap-3">
+        <div class="page-search">
+          <i class="bi bi-search"></i>
+          <input type="text" id="newsSearch" placeholder="Search articles…"/>
+        </div>
+        <div class="results-meta" id="newsCount"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MAIN CONTENT ════════════════════════════════════════════ -->
+<div class="news-page">
+  <div class="container">
+
+    <!-- Featured article (first item) -->
+    <div class="mb-5" id="newsFeaturedRow"></div>
+
+    <!-- Grid -->
+    <div class="row g-4" id="newsGrid"></div>
+
+    <!-- Pagination -->
+    <div class="page-pager" id="newsPager"></div>
+
+  </div>
+</div>
+
+<!-- ══ NEWSLETTER STRIP ════════════════════════════════════════ -->
+<div style="background:linear-gradient(135deg,var(--navy),#0d1e38);padding:72px 0;">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <div style="display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <div style="width:24px;height:1.5px;background:var(--gold)"></div>
+          <span style="font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)">Newsletter</span>
+        </div>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.6rem);color:#fff;margin-bottom:10px;">Stay Ahead of the Curve</h2>
+        <p style="color:rgba(255,255,255,.45);font-size:.95rem;line-height:1.8;margin:0;">Get the latest medical technology news, product launches, and clinical insights delivered to your inbox every two weeks.</p>
+      </div>
+      <div class="col-lg-6">
+        <div style="display:flex;gap:0;max-width:460px;">
+          <input type="email" placeholder="Your email address" style="flex:1;border:1.5px solid rgba(255,255,255,.12);border-right:none;border-radius:8px 0 0 8px;padding:13px 18px;background:rgba(255,255,255,.06);color:#fff;font-family:inherit;font-size:.9rem;outline:none;"/>
+          <button style="background:var(--teal);color:#fff;border:none;padding:0 28px;border-radius:0 8px 8px 0;font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit;white-space:nowrap;transition:background .2s;" onmouseover="this.style.background='var(--teal-light)'" onmouseout="this.style.background='var(--teal)'">Subscribe</button>
+        </div>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.25);margin-top:10px;">No spam. Unsubscribe at any time.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc">Advanced medical solutions connecting healthcare providers with world-class technology since 1999.</p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Company</div><a href="about.html" class="footer-link">About Us</a><a href="equipment.html" class="footer-link">Equipment</a><a href="partners.html" class="footer-link">Partners</a><a href="contact.html" class="footer-link">Contact</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Media</div><a href="news.html" class="footer-link">News</a><a href="videos.html" class="footer-link">Videos</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Equipment</div><a href="equipment.html" class="footer-link">Imaging</a><a href="equipment.html" class="footer-link">Surgical</a><a href="equipment.html" class="footer-link">Monitoring</a><a href="equipment.html" class="footer-link">Critical Care</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Legal</div><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Use</a></div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between">
+      <p class="footer-copy mb-0">© 2024 MedCore Medical Solutions. All rights reserved.</p>
+      <p class="footer-copy mb-0">ISO 13485:2016 Certified</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+/* ── NEWS DATA (inline for standalone page) ─────────────────── */
+const NEWS_ARTICLES = [
+  { id:1, category:'Product Launch', title:'MedCore Introduces Next-Generation 3T MRI Scanner with AI Diagnostics', desc:'Our latest MRI platform combines ultra-high-field imaging with real-time AI-assisted diagnostics, cutting scan times by 40% while improving diagnostic confidence.', date:'December 12, 2024', views:'4.2K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:true },
+  { id:2, category:'Partnership',    title:'MedCore Signs Exclusive Distribution Agreement with Siemens Healthineers', desc:'A landmark deal covering 14 countries across North Africa and the Levant, expanding our portfolio with the full Siemens diagnostic imaging range.', date:'November 28, 2024', views:'3.1K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', hasVideo:false },
+  { id:3, category:'Training',       title:'Annual Biomedical Engineering Summit 2024 Draws 800 Attendees', desc:'MedCore\'s flagship training event brought together clinical engineers, radiologists, and technologists for three days of workshops and certifications.', date:'November 5, 2024', views:'2.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
+  { id:4, category:'Clinical',       title:'Cairo University Hospital Reports 35% Faster ICU Response Using MedCore Monitoring', desc:'A 12-month clinical study demonstrates dramatic improvements in early warning detection and clinical response times across the 64-bed ICU.', date:'October 18, 2024', views:'1.9K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', hasVideo:false },
+  { id:5, category:'Innovation',     title:'MedCore R&D Lab Develops Portable Ultrasound with 5G Remote Diagnostics', desc:'A handheld ultrasound device that streams live imaging to remote specialists via 5G, enabling real-time consultation anywhere in the country.', date:'October 2, 2024', views:'5.6K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=800&q=80', hasVideo:true },
+  { id:6, category:'Industry',       title:'Healthcare Technology Investment in MENA Region Reaches $8.4B in 2024', desc:'A new market report forecasts accelerating growth in medical technology adoption, with Egypt among the three fastest-growing markets in the region.', date:'September 15, 2024', views:'2.3K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&q=80', hasVideo:false },
+  { id:7, category:'Product Launch', title:'New Portable CT Scanner Approved for Ambulance and Field Deployment', desc:'MedCore receives regional certification for the world\'s first portable CT scanner designed specifically for emergency response vehicles and field hospitals.', date:'September 3, 2024', views:'3.8K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:false },
+  { id:8, category:'Partnership',    title:'MedCore and Ministry of Health Sign 5-Year Strategic Supply Agreement', desc:'A comprehensive agreement covering equipment supply, installation, maintenance, and training for 42 public hospitals across Egypt.', date:'August 20, 2024', views:'4.1K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&q=80', hasVideo:false },
+  { id:9, category:'Clinical',       title:'3-Hospital Study Confirms 28% Reduction in Misdiagnosis with AI Imaging', desc:'Peer-reviewed research across three major hospitals demonstrates AI-assisted image analysis\'s impact on diagnostic accuracy and patient outcomes.', date:'August 8, 2024', views:'2.1K', readTime:'7 min', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', hasVideo:false },
+  { id:10, category:'Training',      title:'MedCore Academy Launches Online Certification Platform for Biomedical Engineers', desc:'A new e-learning platform offering manufacturer-accredited certifications accessible to biomedical engineers across the entire region.', date:'July 25, 2024', views:'1.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
+  { id:11, category:'Innovation',    title:'AI Pathology System Detects Cancer Markers 3x Faster Than Manual Review', desc:'A collaboration between MedCore and three regional cancer centers demonstrates breakthrough speed and accuracy in histopathology slide analysis.', date:'July 10, 2024', views:'6.2K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=800&q=80', hasVideo:true },
+  { id:12, category:'Industry',      title:'Report: 72% of MENA Hospitals Plan Major Equipment Upgrades by 2026', desc:'New survey data reveals accelerating investment intentions across the region, driven by aging infrastructure and post-pandemic resilience priorities.', date:'June 28, 2024', views:'2.9K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', hasVideo:false },
+];
+
+const CATEGORIES = ['All',...new Set(NEWS_ARTICLES.map(a=>a.category))];
+let activeFilter = 'All', searchQ = '', currentPage = 1;
+const PER_PAGE = 8;
+
+function getFiltered(){
+  return NEWS_ARTICLES.filter(a=>{
+    const c = activeFilter==='All' || a.category===activeFilter;
+    const s = !searchQ || a.title.toLowerCase().includes(searchQ) || a.desc.toLowerCase().includes(searchQ) || a.category.toLowerCase().includes(searchQ);
+    return c && s;
+  });
+}
+
+function renderFeatured(art){
+  if(!art) return;
+  document.getElementById('newsFeaturedRow').innerHTML = `
+    <a href="news-detail.html?id=${art.id}" class="ncard-featured">
+      <div class="nf-img">
+        <img src="${art.thumb}" alt="${art.title}" loading="lazy"/>
+        <span class="nf-badge">Featured</span>
+      </div>
+      <div class="nf-body">
+        <div class="nf-label">${art.category}</div>
+        <h2 class="nf-title">${art.title}</h2>
+        <p class="nf-desc">${art.desc}</p>
+        <div class="nf-meta">
+          <span><i class="bi bi-calendar3 me-1"></i>${art.date}</span>
+          <span><i class="bi bi-eye me-1"></i>${art.views} views</span>
+          <span><i class="bi bi-clock me-1"></i>${art.readTime} read</span>
+          ${art.hasVideo?'<span style="color:var(--teal)"><i class="bi bi-play-circle-fill me-1"></i>Includes video</span>':''}
+        </div>
+        <span class="ncard-link" style="font-size:.85rem">Read Full Story <i class="bi bi-arrow-right"></i></span>
+      </div>
+    </a>`;
+}
+
+function renderGrid(articles){
+  const grid = document.getElementById('newsGrid');
+  if(!articles.length){
+    grid.innerHTML=`<div class="col-12"><div class="empty-state"><div class="empty-icon"><i class="bi bi-newspaper"></i></div><h5>No articles found</h5><p>Try adjusting your search or filter.</p></div></div>`;
+    return;
+  }
+  grid.innerHTML = articles.map(a=>`
+    <div class="col-md-6 col-lg-4 card-appear">
+      <a href="news-detail.html?id=${a.id}" class="ncard">
+        <div class="ncard-img">
+          <img src="${a.thumb}" alt="${a.title}" loading="lazy"/>
+          <span class="ncard-cat">${a.category}</span>
+          ${a.hasVideo?'<span class="ncard-play"><i class="bi bi-play-fill"></i></span>':''}
+        </div>
+        <div class="ncard-body">
+          <div class="ncard-meta">
+            <span class="ncard-date"><i class="bi bi-calendar3 me-1"></i>${a.date}</span>
+            <span class="ncard-views"><i class="bi bi-eye"></i>${a.views}</span>
+          </div>
+          <h3 class="ncard-title">${a.title}</h3>
+          <p class="ncard-desc">${a.desc}</p>
+          <span class="ncard-link">${a.readTime} read <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>`).join('');
+  requestAnimationFrame(()=>{
+    grid.querySelectorAll('.card-appear').forEach((el,i)=>setTimeout(()=>el.classList.add('in'), i*60));
+  });
+}
+
+function renderPager(total, page){
+  const pager = document.getElementById('newsPager');
+  const pages = Math.ceil(total/PER_PAGE);
+  if(pages<=1){ pager.innerHTML=''; return; }
+  let html=`<button class="pg-btn arrow" onclick="newsPage(${Math.max(1,page-1)})"><i class="bi bi-chevron-left"></i></button>`;
+  for(let i=1;i<=pages;i++) html+=`<button class="pg-btn ${i===page?'active':''}" onclick="newsPage(${i})">${i}</button>`;
+  html+=`<button class="pg-btn arrow" onclick="newsPage(${Math.min(pages,page+1)})"><i class="bi bi-chevron-right"></i></button>`;
+  pager.innerHTML=html;
+}
+
+window.newsPage = function(p){ currentPage=p; render(); window.scrollTo({top:350,behavior:'smooth'}); };
+
+function render(){
+  const filtered = getFiltered();
+  document.getElementById('newsCount').innerHTML=`<strong>${filtered.length}</strong> articles`;
+  const start = (currentPage-1)*PER_PAGE;
+  const page  = filtered.slice(start, start+PER_PAGE);
+  // Show featured only on first page / no filter
+  if(currentPage===1 && activeFilter==='All' && !searchQ){
+    renderFeatured(NEWS_ARTICLES[0]);
+    renderGrid(page.filter(a=>a.id!==NEWS_ARTICLES[0].id));
+  } else {
+    document.getElementById('newsFeaturedRow').innerHTML='';
+    renderGrid(page);
+  }
+  renderPager(filtered.length, currentPage);
+}
+
+/* build filter tabs */
+const bar = document.getElementById('newsFilterBar');
+bar.innerHTML = CATEGORIES.map(cat=>{
+  const count = cat==='All'?NEWS_ARTICLES.length:NEWS_ARTICLES.filter(a=>a.category===cat).length;
+  return `<button class="ftab ${cat==='All'?'active':''}" data-cat="${cat}">${cat} <span class="ftab-count">${count}</span></button>`;
+}).join('');
+bar.querySelectorAll('.ftab').forEach(btn=>btn.addEventListener('click',()=>{
+  bar.querySelectorAll('.ftab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  activeFilter=btn.dataset.cat; currentPage=1; render();
+}));
+
+document.getElementById('newsSearch').addEventListener('input', e=>{
+  searchQ=e.target.value.trim().toLowerCase(); currentPage=1; render();
+});
+
+render();
+</script>
+</body>
+</html>

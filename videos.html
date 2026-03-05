@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Video Library — MedCore</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        
+       
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ════════════════════════════════════════════════════ -->
+<div class="ph">
+  <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&q=80')"></div>
+  <div class="ph-grid"></div>
+  <div class="ph-glow"></div>
+  <div class="ph-deco">VIDEO</div>
+  <div class="container">
+    <div class="ph-inner col-lg-7">
+      <div class="ph-eyebrow"><span>Video Library</span></div>
+      <h1>Watch, Learn, <em>Explore</em></h1>
+      <p>Product demonstrations, clinical training sessions, expert interviews, event highlights, and surgical procedure walkthroughs — all in one place.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ VIDEO LIBRARY BODY ══════════════════════════════════════ -->
+<div class="vlib-page">
+
+  <!-- Filter Bar (dark) -->
+  <div class="filter-bar-sticky">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+        <div class="ftabs" id="vidFilterBar"></div>
+        <div class="d-flex align-items-center gap-3">
+          <div class="page-search">
+            <i class="bi bi-search"></i>
+            <input type="text" id="vidSearch" placeholder="Search videos…"/>
+          </div>
+          <div class="results-meta" id="vidCount"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" style="position:relative;z-index:1;padding-top:64px;padding-bottom:100px;">
+
+    <!-- Featured video -->
+    <div class="row mb-5">
+      <div class="col-lg-8 mb-4 mb-lg-0" id="vidFeaturedCol">
+        <!-- JS renders -->
+      </div>
+      <div class="col-lg-4">
+        <div style="font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:8px;">
+          <div style="width:18px;height:1.5px;background:var(--gold)"></div>Up Next
+        </div>
+        <div id="vidSidebar" style="display:flex;flex-direction:column;gap:0;border:1px solid rgba(255,255,255,.07);border-radius:10px;overflow:hidden;max-height:430px;overflow-y:auto;">
+          <!-- JS renders -->
+        </div>
+      </div>
+    </div>
+
+    <!-- All videos grid -->
+    <div style="font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:24px;display:flex;align-items:center;gap:10px;">
+      <div style="width:20px;height:1px;background:rgba(255,255,255,.2)"></div>
+      <span id="gridSectionLabel">All Videos</span>
+    </div>
+    <div class="row g-4" id="vidGrid"></div>
+    <div class="page-pager" id="vidPager"></div>
+
+  </div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc">Advanced medical solutions connecting healthcare providers with world-class technology since 1999.</p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Company</div><a href="about.html" class="footer-link">About Us</a><a href="equipment.html" class="footer-link">Equipment</a><a href="partners.html" class="footer-link">Partners</a><a href="contact.html" class="footer-link">Contact</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Media</div><a href="news.html" class="footer-link">News</a><a href="videos.html" class="footer-link">Videos</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Equipment</div><a href="equipment.html" class="footer-link">All Equipment</a><a href="equipment.html" class="footer-link">Imaging</a><a href="equipment.html" class="footer-link">Critical Care</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Legal</div><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Use</a></div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between">
+      <p class="footer-copy mb-0">© 2024 MedCore Medical Solutions. All rights reserved.</p>
+      <p class="footer-copy mb-0">ISO 13485:2016 Certified</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ VIDEO MODAL ══════════════════════════════════════════════ -->
+<div class="video-modal-backdrop" id="vidModal" onclick="closeVidModal()">
+  <div class="vm-inner" onclick="event.stopPropagation()">
+    <button class="vm-close" onclick="closeVidModal()"><i class="bi bi-x"></i></button>
+    <iframe id="vidFrame" src="" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+/* ── VIDEO DATA ─────────────────────────────────────────────── */
+const VIDEOS = [
+  { id:1,  category:'Product Demo',  title:'MAGNETOM Lumina 3T MRI — Full Product Walkthrough', desc:'An in-depth tour of the new 3T MRI system covering bore design, AI integration, and clinical workflow improvements.', duration:'6:24', date:'Dec 2024', views:'8.4K', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', featured:true,  url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:2,  category:'Clinical',      title:'AI-Assisted Radiology: Live Diagnostic Demonstration', desc:'Watch our NeuraScan AI system detect and flag anomalies in real time during a live imaging session.', duration:'4:10', date:'Dec 2024', views:'5.1K', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:3,  category:'Product Demo',  title:'SOMATOM Go.Top CT Scanner — 128-Slice Demonstration', desc:'Cardiac and oncology imaging capabilities showcased with real-time dose reduction monitoring.', duration:'5:42', date:'Nov 2024', views:'3.8K', thumb:'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:4,  category:'Training',      title:'Biomedical Engineering Summit 2024 — Highlights', desc:'Three days of workshops, certifications, and live equipment demonstrations condensed into one highlight reel.', duration:'8:15', date:'Nov 2024', views:'4.2K', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:5,  category:'Product Demo',  title:'5G Portable Ultrasound — Field Deployment Test', desc:'Live test of our new handheld ultrasound streaming imaging to a remote specialist with sub-100ms latency.', duration:'7:15', date:'Oct 2024', views:'6.9K', thumb:'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:6,  category:'Clinical',      title:'ICU Monitoring Integration at Cairo University Hospital', desc:'How the IntelliVue monitoring ecosystem transformed early warning response in a 64-bed intensive care unit.', duration:'9:30', date:'Oct 2024', views:'3.2K', thumb:'https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:7,  category:'Product Demo',  title:'EVIS X1 Endoscopy — 4K AI-Assisted Polyp Detection', desc:'Live colonoscopy procedure demonstrating the AI CADe detection algorithm highlighting lesions in real time.', duration:'11:20', date:'Sep 2024', views:'7.3K', thumb:'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:8,  category:'Training',      title:'Ventilator PAV+ Mode — Clinical Setup Tutorial', desc:'Step-by-step setup guide for Proportional Assist Ventilation+ on the Puritan Bennett 980 ventilator.', duration:'14:05', date:'Sep 2024', views:'2.8K', thumb:'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:9,  category:'Event',         title:'MedCore Annual Conference 2024 — Opening Address', desc:'CEO Dr. Karim El-Sayed\'s opening address at the 2024 Annual Conference covering the company\'s strategic vision.', duration:'18:44', date:'Aug 2024', views:'1.9K', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:10, category:'Clinical',      title:'cobas 8000 Laboratory Automation — Throughput Analysis', desc:'Comparing manual vs automated processing in a high-volume hospital laboratory — 3,600 tests/hour demonstrated live.', duration:'6:58', date:'Aug 2024', views:'2.4K', thumb:'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:11, category:'Training',      title:'MRI Safety & Installation — Site Preparation Guide', desc:'Comprehensive guide for biomedical engineers and hospital facilities teams preparing for MRI suite installation.', duration:'22:10', date:'Jul 2024', views:'4.1K', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id:12, category:'Event',         title:'Siemens Partnership Signing — Behind the Scenes', desc:'Exclusive footage from the signing ceremony of our landmark exclusive distribution agreement with Siemens Healthineers.', duration:'4:30', date:'Nov 2024', views:'5.5K', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', featured:false, url:'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+];
+
+const VID_CATS = ['All',...new Set(VIDEOS.map(v=>v.category))];
+let vFilter='All', vSearch='', vPage=1;
+const V_PER_PAGE=8;
+
+function vFiltered(){
+  return VIDEOS.filter(v=>{
+    const c=vFilter==='All'||v.category===vFilter;
+    const s=!vSearch||v.title.toLowerCase().includes(vSearch)||v.desc.toLowerCase().includes(vSearch)||v.category.toLowerCase().includes(vSearch);
+    return c&&s;
+  });
+}
+
+/* ── OPEN/CLOSE MODAL ──────────────────────────────────────── */
+window.openVideo = function(url){
+  document.getElementById('vidFrame').src=url+'?autoplay=1';
+  document.getElementById('vidModal').classList.add('open');
+  document.body.style.overflow='hidden';
+};
+window.closeVidModal = function(){
+  document.getElementById('vidFrame').src='';
+  document.getElementById('vidModal').classList.remove('open');
+  document.body.style.overflow='';
+};
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeVidModal(); });
+
+/* ── FEATURED ──────────────────────────────────────────────── */
+function renderFeatured(v){
+  document.getElementById('vidFeaturedCol').innerHTML=`
+    <div class="vcard-featured" onclick="openVideo('${v.url}')">
+      <div class="vf-thumb">
+        <img src="${v.thumb}" alt="${v.title}" loading="lazy"/>
+        <div class="vf-overlay"><div class="vf-play"><i class="bi bi-play-fill" style="margin-left:4px"></i></div></div>
+        <span class="vf-cat">${v.category}</span>
+        <span class="vf-dur"><i class="bi bi-play-circle me-1"></i>${v.duration}</span>
+      </div>
+      <div class="vf-body">
+        <div class="vf-label">Featured Video</div>
+        <h2 class="vf-title">${v.title}</h2>
+        <p class="vf-desc">${v.desc}</p>
+        <div class="vf-meta">
+          <span><i class="bi bi-calendar3 me-1"></i>${v.date}</span>
+          <span class="dot"></span>
+          <span><i class="bi bi-eye me-1"></i>${v.views} views</span>
+          <span class="dot"></span>
+          <span><i class="bi bi-play-circle me-1"></i>${v.duration}</span>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ── SIDEBAR ───────────────────────────────────────────────── */
+function renderSidebar(featured, list){
+  const sidebar = document.getElementById('vidSidebar');
+  const items = list.filter(v=>v.id!==featured.id).slice(0,5);
+  sidebar.innerHTML = items.map(v=>`
+    <div onclick="openVideo('${v.url}')" style="display:flex;gap:0;border-bottom:1px solid rgba(255,255,255,.05);cursor:pointer;transition:background .2s;" onmouseover="this.style.background='rgba(255,255,255,.04)'" onmouseout="this.style.background='transparent'">
+      <div style="width:100px;flex-shrink:0;position:relative;overflow:hidden;min-height:70px;">
+        <img src="${v.thumb}" alt="${v.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,22,40,.4);">
+          <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:.7rem;"><i class="bi bi-play-fill" style="margin-left:2px"></i></div>
+        </div>
+        <span style="position:absolute;bottom:4px;right:5px;background:rgba(10,22,40,.88);color:#fff;font-size:.58rem;font-weight:600;padding:2px 6px;border-radius:2px;">${v.duration}</span>
+      </div>
+      <div style="padding:10px 12px;flex:1;">
+        <div style="font-size:.58rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal-light);margin-bottom:4px;">${v.category}</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:.88rem;font-weight:700;color:rgba(255,255,255,.75);line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${v.title}</div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:5px;"><i class="bi bi-eye me-1"></i>${v.views}</div>
+      </div>
+    </div>`).join('');
+}
+
+/* ── GRID ──────────────────────────────────────────────────── */
+function renderGrid(items){
+  const grid=document.getElementById('vidGrid');
+  if(!items.length){
+    grid.innerHTML=`<div class="col-12"><div class="empty-state"><div class="empty-icon" style="color:rgba(255,255,255,.15)"><i class="bi bi-camera-video"></i></div><h5 style="color:rgba(255,255,255,.6)">No videos found</h5><p>Try adjusting your search or filter.</p></div></div>`;
+    return;
+  }
+  grid.innerHTML=items.map(v=>`
+    <div class="col-md-6 col-lg-3 card-appear">
+      <div class="vcard" onclick="openVideo('${v.url}')">
+        <div class="vcard-thumb">
+          <img src="${v.thumb}" alt="${v.title}" loading="lazy"/>
+          <div class="vcard-play-wrap"><div class="vcard-play"><i class="bi bi-play-fill" style="margin-left:3px"></i></div></div>
+          <span class="vcard-cat-badge">${v.category}</span>
+          <span class="vcard-dur">${v.duration}</span>
+        </div>
+        <div class="vcard-body">
+          <div class="vcard-meta">
+            <span>${v.date}</span><span class="dot"></span>
+            <span><i class="bi bi-eye me-1"></i>${v.views}</span>
+          </div>
+          <h3 class="vcard-title">${v.title}</h3>
+          <p class="vcard-desc">${v.desc}</p>
+        </div>
+      </div>
+    </div>`).join('');
+  requestAnimationFrame(()=>grid.querySelectorAll('.card-appear').forEach((el,i)=>setTimeout(()=>el.classList.add('in'),i*50)));
+}
+
+function renderPager(total,page){
+  const pager=document.getElementById('vidPager');
+  const pages=Math.ceil(total/V_PER_PAGE);
+  if(pages<=1){pager.innerHTML='';return;}
+  let html=`<button class="pg-btn arrow" onclick="vidPage(${Math.max(1,page-1)})"><i class="bi bi-chevron-left"></i></button>`;
+  for(let i=1;i<=pages;i++) html+=`<button class="pg-btn ${i===page?'active':''}" onclick="vidPage(${i})">${i}</button>`;
+  html+=`<button class="pg-btn arrow" onclick="vidPage(${Math.min(pages,page+1)})"><i class="bi bi-chevron-right"></i></button>`;
+  pager.innerHTML=html;
+}
+window.vidPage=function(p){vPage=p;renderAll();window.scrollTo({top:400,behavior:'smooth'});};
+
+function renderAll(){
+  const filtered=vFiltered();
+  document.getElementById('vidCount').innerHTML=`<strong>${filtered.length}</strong> videos`;
+  document.getElementById('gridSectionLabel').textContent = vFilter==='All'&&!vSearch?'All Videos':`${filtered.length} Results`;
+
+  const featured = VIDEOS.find(v=>v.featured)||VIDEOS[0];
+  if(vPage===1&&vFilter==='All'&&!vSearch){
+    renderFeatured(featured);
+    renderSidebar(featured, VIDEOS);
+    document.querySelector('.row.mb-5').style.display='';
+  } else {
+    document.querySelector('.row.mb-5').style.display='none';
+  }
+
+  const start=(vPage-1)*V_PER_PAGE;
+  const page=filtered.slice(start,start+V_PER_PAGE);
+  renderGrid(page);
+  renderPager(filtered.length,vPage);
+}
+
+/* build tabs */
+const vbar=document.getElementById('vidFilterBar');
+vbar.innerHTML=VID_CATS.map(cat=>{
+  const count=cat==='All'?VIDEOS.length:VIDEOS.filter(v=>v.category===cat).length;
+  return `<button class="ftab ${cat==='All'?'active':''}" data-cat="${cat}">${cat} <span class="ftab-count">${count}</span></button>`;
+}).join('');
+vbar.querySelectorAll('.ftab').forEach(btn=>btn.addEventListener('click',()=>{
+  vbar.querySelectorAll('.ftab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  vFilter=btn.dataset.cat; vPage=1; renderAll();
+}));
+document.getElementById('vidSearch').addEventListener('input',e=>{
+  vSearch=e.target.value.trim().toLowerCase(); vPage=1; renderAll();
+});
+
+renderAll();
+</script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Equipment Catalog — MedCore</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+<a class="navbar-brand" href="index.html">
+    <img src="99.jpeg" alt="ACMI">
+</a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-center gap-1">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html">Partners</a></li>
+        <li><a class="nav-link" href="news.html">News</a></li>
+        <li><a class="nav-link active" href="videos.html">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ════════════════════════════════════════════════════ -->
+<div class="ph">
+  <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1600&q=80')"></div>
+  <div class="ph-grid"></div>
+  <div class="ph-glow"></div>
+  <div class="ph-deco">EQUIP</div>
+  <div class="container">
+    <div class="ph-inner col-lg-7">
+      <div class="ph-eyebrow"><span>Equipment Catalog</span></div>
+      <h1>World-Class Medical <em>Equipment</em></h1>
+      <p>From diagnostic imaging to critical care — a comprehensive range of precision-engineered medical technology sourced from the world's leading manufacturers.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FILTER BAR ══════════════════════════════════════════════ -->
+<div class="filter-bar-sticky">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
+      <div class="ftabs" id="equipFilterBar"></div>
+      <div class="d-flex align-items-center gap-3">
+        <div class="page-search">
+          <i class="bi bi-search"></i>
+          <input type="text" id="equipSearch" placeholder="Search equipment…"/>
+        </div>
+        <div class="view-toggle">
+          <button class="vt-btn active" id="viewGrid" title="Grid view"><i class="bi bi-grid-3x3-gap"></i></button>
+          <button class="vt-btn" id="viewList" title="List view"><i class="bi bi-list-ul"></i></button>
+        </div>
+        <div class="results-meta" id="equipCount"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ EQUIPMENT GRID ══════════════════════════════════════════ -->
+<div class="equip-page">
+  <div class="container">
+    <div class="row g-4" id="equipGrid"></div>
+    <div class="page-pager" id="equipPager"></div>
+  </div>
+</div>
+
+<!-- ══ CTA STRIP ═══════════════════════════════════════════════ -->
+<div style="background:linear-gradient(135deg,var(--teal),var(--navy));padding:80px 0;text-align:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:50px 50px;"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:#fff;margin-bottom:14px;">Can't Find What You Need?</h2>
+    <p style="color:rgba(255,255,255,.55);font-size:.96rem;margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Our team of clinical specialists can source any medical equipment — even if it's not listed in our catalog.</p>
+    <a href="contact.html" class="btn-med me-3">Contact Our Team</a>
+    <a href="partners.html" class="btn-out" style="border-color:rgba(255,255,255,.3);color:rgba(255,255,255,.7);">View Our Partners</a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-brand">Med<span>Core</span></div>
+        <p class="footer-desc">Advanced medical solutions connecting healthcare providers with world-class technology since 1999.</p>
+        <div class="mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Company</div><a href="about.html" class="footer-link">About Us</a><a href="equipment.html" class="footer-link">Equipment</a><a href="partners.html" class="footer-link">Partners</a><a href="contact.html" class="footer-link">Contact</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Equipment</div><a href="equipment.html" class="footer-link">MRI / CT</a><a href="equipment.html" class="footer-link">Ultrasound</a><a href="equipment.html" class="footer-link">Critical Care</a><a href="equipment.html" class="footer-link">Laboratory</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Services</div><a href="#" class="footer-link">Installation</a><a href="#" class="footer-link">Maintenance</a><a href="#" class="footer-link">Training</a></div>
+      <div class="col-6 col-lg-2"><div class="footer-heading">Legal</div><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Use</a></div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between">
+      <p class="footer-copy mb-0">© 2024 MedCore Medical Solutions. All rights reserved.</p>
+      <p class="footer-copy mb-0">ISO 13485:2016 Certified</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/equipment-data.js"></script>
+<script src="assets/js/equipment.js"></script>
+</body>
+</html>
