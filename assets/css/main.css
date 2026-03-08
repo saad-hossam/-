@@ -416,3 +416,10 @@ footer { background: #060e1a; padding: 60px 0 30px; }
   font-size: 14px !important;
   font-weight: 700;
 }
+
+  @media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav {
+        flex-direction: row;
+        margin: auto;
+    }
+}
