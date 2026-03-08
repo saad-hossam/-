@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>News & Insights — MedCore</title>
+  <title>News & Insights — AACMI</title>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/css/main.css"/>
@@ -22,8 +22,9 @@
 </a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
-      <ul class="navbar-nav align-items-center gap-1">
+    <div class="collapse navbar-collapse" id="navMenu">
+      <!-- Nav links -->
+      <ul class="navbar-nav align-items-center gap-1 mx-auto">
         <li><a class="nav-link" href="index.html">Home</a></li>
         <li><a class="nav-link" href="about.html">About</a></li>
         <li><a class="nav-link" href="equipment.html">Equipment</a></li>
@@ -31,8 +32,12 @@
         <li><a class="nav-link" href="news.html">News</a></li>
         <li><a class="nav-link active" href="videos.html">Videos</a></li>
         <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
-        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
       </ul>
+      <!-- Separated controls -->
+      <div class="nav-controls d-flex align-items-center gap-2">
+        <div class="nav-divider"></div>
+        <button class="lang-btn" id="langToggle">&#1593;&#1585;&#1576;&#1610;</button>
+      </div>
     </div>
   </div>
 </nav>
@@ -48,7 +53,7 @@
     <div class="ph-inner col-lg-7">
       <div class="ph-eyebrow"><span>News & Insights</span></div>
       <h1>Medical Industry <em>Updates</em></h1>
-      <p>Product launches, clinical studies, partnership announcements, and industry analysis from MedCore and our global network.</p>
+      <p>Product launches, clinical studies, partnership announcements, and industry analysis from AACMI and our global network.</p>
     </div>
   </div>
 </div>
@@ -108,13 +113,18 @@
   </div>
 </div>
 
-<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
 <footer>
   <div class="container">
     <div class="row g-4">
+
       <div class="col-lg-4 mb-3">
-        <div class="footer-brand">Med<span>Core</span></div>
-        <p class="footer-desc">Advanced medical solutions connecting healthcare providers with world-class technology since 1999.</p>
+        <div class="footer-brand"><img src="99.jpeg" style="height: 70px;" alt=""></div>
+        <p class="footer-desc" data-i18n="footer.desc">
+          Advanced medical solutions connecting healthcare providers with world-class technology since 1999.
+        </p>
         <div class="mt-3">
           <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
           <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
@@ -122,16 +132,49 @@
           <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
         </div>
       </div>
-      <div class="col-6 col-lg-2"><div class="footer-heading">Company</div><a href="about.html" class="footer-link">About Us</a><a href="equipment.html" class="footer-link">Equipment</a><a href="partners.html" class="footer-link">Partners</a><a href="contact.html" class="footer-link">Contact</a></div>
-      <div class="col-6 col-lg-2"><div class="footer-heading">Media</div><a href="news.html" class="footer-link">News</a><a href="videos.html" class="footer-link">Videos</a></div>
-      <div class="col-6 col-lg-2"><div class="footer-heading">Equipment</div><a href="equipment.html" class="footer-link">Imaging</a><a href="equipment.html" class="footer-link">Surgical</a><a href="equipment.html" class="footer-link">Monitoring</a><a href="equipment.html" class="footer-link">Critical Care</a></div>
-      <div class="col-6 col-lg-2"><div class="footer-heading">Legal</div><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Use</a></div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.company">Company</div>
+        <a href="about.html"     class="footer-link" data-i18n="nav.about">About</a>
+        <a href="equipment.html" class="footer-link" data-i18n="nav.equipment">Equipment</a>
+        <a href="partners.html"  class="footer-link" data-i18n="nav.partners">Partners</a>
+        <a href="contact.html"   class="footer-link" data-i18n="nav.contact">Contact Us</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.services">Services</div>
+        <a href="#" class="footer-link" data-i18n="footer.install">Installation</a>
+        <a href="#" class="footer-link" data-i18n="footer.maint">Maintenance</a>
+        <a href="#" class="footer-link" data-i18n="footer.training">Training</a>
+        <a href="#" class="footer-link" data-i18n="footer.consulting">Consulting</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.equipment">Equipment</div>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.imaging">Imaging</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.surgical">Surgical</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.monitoring">Monitoring</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.critical">Critical Care</a>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading" data-i18n="footer.legal">Legal</div>
+        <a href="#" class="footer-link" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" class="footer-link" data-i18n="footer.terms">Terms of Use</a>
+        <a href="#" class="footer-link" data-i18n="footer.certs">Certifications</a>
+      </div>
+
     </div>
+
     <hr class="footer-divider"/>
-    <div class="d-flex flex-wrap justify-content-between">
-      <p class="footer-copy mb-0">© 2024 MedCore Medical Solutions. All rights reserved.</p>
-      <p class="footer-copy mb-0">ISO 13485:2016 Certified</p>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="footer-copy mb-0" data-i18n="footer.copy">
+        © 2024 AACMI Medical Solutions. All rights reserved.
+      </p>
+     
     </div>
+
   </div>
 </footer>
 
@@ -141,17 +184,17 @@
 <script>
 /* ── NEWS DATA (inline for standalone page) ─────────────────── */
 const NEWS_ARTICLES = [
-  { id:1, category:'Product Launch', title:'MedCore Introduces Next-Generation 3T MRI Scanner with AI Diagnostics', desc:'Our latest MRI platform combines ultra-high-field imaging with real-time AI-assisted diagnostics, cutting scan times by 40% while improving diagnostic confidence.', date:'December 12, 2024', views:'4.2K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:true },
-  { id:2, category:'Partnership',    title:'MedCore Signs Exclusive Distribution Agreement with Siemens Healthineers', desc:'A landmark deal covering 14 countries across North Africa and the Levant, expanding our portfolio with the full Siemens diagnostic imaging range.', date:'November 28, 2024', views:'3.1K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', hasVideo:false },
-  { id:3, category:'Training',       title:'Annual Biomedical Engineering Summit 2024 Draws 800 Attendees', desc:'MedCore\'s flagship training event brought together clinical engineers, radiologists, and technologists for three days of workshops and certifications.', date:'November 5, 2024', views:'2.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
-  { id:4, category:'Clinical',       title:'Cairo University Hospital Reports 35% Faster ICU Response Using MedCore Monitoring', desc:'A 12-month clinical study demonstrates dramatic improvements in early warning detection and clinical response times across the 64-bed ICU.', date:'October 18, 2024', views:'1.9K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', hasVideo:false },
-  { id:5, category:'Innovation',     title:'MedCore R&D Lab Develops Portable Ultrasound with 5G Remote Diagnostics', desc:'A handheld ultrasound device that streams live imaging to remote specialists via 5G, enabling real-time consultation anywhere in the country.', date:'October 2, 2024', views:'5.6K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=800&q=80', hasVideo:true },
+  { id:1, category:'Product Launch', title:'AACMI Introduces Next-Generation 3T MRI Scanner with AI Diagnostics', desc:'Our latest MRI platform combines ultra-high-field imaging with real-time AI-assisted diagnostics, cutting scan times by 40% while improving diagnostic confidence.', date:'December 12, 2024', views:'4.2K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:true },
+  { id:2, category:'Partnership',    title:'AACMI Signs Exclusive Distribution Agreement with Siemens Healthineers', desc:'A landmark deal covering 14 countries across North Africa and the Levant, expanding our portfolio with the full Siemens diagnostic imaging range.', date:'November 28, 2024', views:'3.1K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', hasVideo:false },
+  { id:3, category:'Training',       title:'Annual Biomedical Engineering Summit 2024 Draws 800 Attendees', desc:'AACMI\'s flagship training event brought together clinical engineers, radiologists, and technologists for three days of workshops and certifications.', date:'November 5, 2024', views:'2.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
+  { id:4, category:'Clinical',       title:'Cairo University Hospital Reports 35% Faster ICU Response Using AACMI Monitoring', desc:'A 12-month clinical study demonstrates dramatic improvements in early warning detection and clinical response times across the 64-bed ICU.', date:'October 18, 2024', views:'1.9K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', hasVideo:false },
+  { id:5, category:'Innovation',     title:'AACMI R&D Lab Develops Portable Ultrasound with 5G Remote Diagnostics', desc:'A handheld ultrasound device that streams live imaging to remote specialists via 5G, enabling real-time consultation anywhere in the country.', date:'October 2, 2024', views:'5.6K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=800&q=80', hasVideo:true },
   { id:6, category:'Industry',       title:'Healthcare Technology Investment in MENA Region Reaches $8.4B in 2024', desc:'A new market report forecasts accelerating growth in medical technology adoption, with Egypt among the three fastest-growing markets in the region.', date:'September 15, 2024', views:'2.3K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&q=80', hasVideo:false },
-  { id:7, category:'Product Launch', title:'New Portable CT Scanner Approved for Ambulance and Field Deployment', desc:'MedCore receives regional certification for the world\'s first portable CT scanner designed specifically for emergency response vehicles and field hospitals.', date:'September 3, 2024', views:'3.8K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:false },
-  { id:8, category:'Partnership',    title:'MedCore and Ministry of Health Sign 5-Year Strategic Supply Agreement', desc:'A comprehensive agreement covering equipment supply, installation, maintenance, and training for 42 public hospitals across Egypt.', date:'August 20, 2024', views:'4.1K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&q=80', hasVideo:false },
+  { id:7, category:'Product Launch', title:'New Portable CT Scanner Approved for Ambulance and Field Deployment', desc:'AACMI receives regional certification for the world\'s first portable CT scanner designed specifically for emergency response vehicles and field hospitals.', date:'September 3, 2024', views:'3.8K', readTime:'4 min', thumb:'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=800&q=80', hasVideo:false },
+  { id:8, category:'Partnership',    title:'AACMI and Ministry of Health Sign 5-Year Strategic Supply Agreement', desc:'A comprehensive agreement covering equipment supply, installation, maintenance, and training for 42 public hospitals across Egypt.', date:'August 20, 2024', views:'4.1K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&q=80', hasVideo:false },
   { id:9, category:'Clinical',       title:'3-Hospital Study Confirms 28% Reduction in Misdiagnosis with AI Imaging', desc:'Peer-reviewed research across three major hospitals demonstrates AI-assisted image analysis\'s impact on diagnostic accuracy and patient outcomes.', date:'August 8, 2024', views:'2.1K', readTime:'7 min', thumb:'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80', hasVideo:false },
-  { id:10, category:'Training',      title:'MedCore Academy Launches Online Certification Platform for Biomedical Engineers', desc:'A new e-learning platform offering manufacturer-accredited certifications accessible to biomedical engineers across the entire region.', date:'July 25, 2024', views:'1.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
-  { id:11, category:'Innovation',    title:'AI Pathology System Detects Cancer Markers 3x Faster Than Manual Review', desc:'A collaboration between MedCore and three regional cancer centers demonstrates breakthrough speed and accuracy in histopathology slide analysis.', date:'July 10, 2024', views:'6.2K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=800&q=80', hasVideo:true },
+  { id:10, category:'Training',      title:'AACMI Academy Launches Online Certification Platform for Biomedical Engineers', desc:'A new e-learning platform offering manufacturer-accredited certifications accessible to biomedical engineers across the entire region.', date:'July 25, 2024', views:'1.7K', readTime:'3 min', thumb:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80', hasVideo:true },
+  { id:11, category:'Innovation',    title:'AI Pathology System Detects Cancer Markers 3x Faster Than Manual Review', desc:'A collaboration between AACMI and three regional cancer centers demonstrates breakthrough speed and accuracy in histopathology slide analysis.', date:'July 10, 2024', views:'6.2K', readTime:'6 min', thumb:'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=800&q=80', hasVideo:true },
   { id:12, category:'Industry',      title:'Report: 72% of MENA Hospitals Plan Major Equipment Upgrades by 2026', desc:'New survey data reveals accelerating investment intentions across the region, driven by aging infrastructure and post-pandemic resilience priorities.', date:'June 28, 2024', views:'2.9K', readTime:'5 min', thumb:'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80', hasVideo:false },
 ];
 

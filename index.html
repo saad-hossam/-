@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>MedCore — Advanced Medical Solutions</title>
+  <title>AACMI — Advanced Medical Solutions</title>
 
   <!-- Bootstrap -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
   <!-- Bootstrap Icons -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
-  <!-- MedCore Styles -->
+  <!-- AACMI Styles -->
   <link rel="stylesheet" href="assets/css/main.css"/>
   <link rel="stylesheet" href="assets/css/theme.css"/>
   <link rel="stylesheet" href="assets/css/index.css"/>
@@ -27,8 +27,9 @@
 </a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
-      <ul class="navbar-nav align-items-center gap-1">
+    <div class="collapse navbar-collapse" id="navMenu">
+      <!-- Nav links -->
+      <ul class="navbar-nav align-items-center gap-1 mx-auto">
         <li><a class="nav-link" href="index.html">Home</a></li>
         <li><a class="nav-link" href="about.html">About</a></li>
         <li><a class="nav-link" href="equipment.html">Equipment</a></li>
@@ -36,8 +37,12 @@
         <li><a class="nav-link" href="news.html">News</a></li>
         <li><a class="nav-link active" href="videos.html">Videos</a></li>
         <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
-        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
       </ul>
+      <!-- Separated controls -->
+      <div class="nav-controls d-flex align-items-center gap-2">
+        <div class="nav-divider"></div>
+        <button class="lang-btn" id="langToggle">&#1593;&#1585;&#1576;&#1610;</button>
+      </div>
     </div>
   </div>
 </nav>
@@ -99,7 +104,7 @@
               </p>
               <div class="d-flex flex-wrap gap-3">
                 <a href="equipment.html" class="btn-med" data-i18n="slide2.btn1">View Equipment</a>
-                <a href="contact.html"   class="btn-out" data-i18n="slide2.btn2">Request Demo</a>
+                <a href="contact.html"   class="btn-out" data-i18n="slide2.btn2">Contact Us </a>
               </div>
             </div>
           </div>
@@ -145,6 +150,32 @@
 </div>
 
 
+<!-- ══════════════════════════════════════════════════
+     STATS BAR
+══════════════════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="25">0</div>
+        <div class="stat-label" data-i18n="stat.years">Years of Excellence</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="1200">0</div>
+        <div class="stat-label" data-i18n="stat.hospitals">Hospitals Served</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="48">0</div>
+        <div class="stat-label" data-i18n="stat.partners">Global Partners</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-2">
+        <div class="stat-num" data-count="99">0</div>
+        <div class="stat-label" data-i18n="stat.satisfaction">% Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</div>
+
 
 <!-- ══════════════════════════════════════════════════
      ABOUT
@@ -159,7 +190,7 @@
              or cause horizontal scroll — the padding makes room for it -->
         <div class="position-relative pe-lg-3" style="padding-bottom: 30px; overflow: visible;">
           <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80"
-               alt="About MedCore" class="about-img"/>
+               alt="About AACMI" class="about-img"/>
           <div class="about-badge">
             <div class="about-badge-num">25+</div>
             <div class="about-badge-txt" data-i18n="about.badge">Years of<br/>Medical Excellence</div>
@@ -169,13 +200,13 @@
 
       <!-- Text -->
       <div class="col-lg-6 fade-up d2" style="padding-top:2rem">
-        <span class="section-label" data-i18n="about.label">About MedCore</span>
+        <span class="section-label" data-i18n="about.label">About AACMI</span>
         <h2 class="section-title" data-i18n="about.title">
           Advancing Healthcare Through <span>Innovation</span>
         </h2>
         <div class="section-line"></div>
         <p class="section-desc mb-4" data-i18n="about.desc">
-          MedCore has been at the forefront of medical technology distribution and services since
+          AACMI has been at the forefront of medical technology distribution and services since
           1999. We bridge the gap between world-class medical innovation and healthcare providers
           who need it most.
         </p>
@@ -333,7 +364,7 @@
       <h2 class="section-title">Medical <span>Industry</span> Updates</h2>
       <div class="section-line mx-auto"></div>
       <p class="section-desc mx-auto" style="color:rgba(255,255,255,0.5)">
-        Stay informed with the latest product launches, clinical studies, and industry insights from MedCore and our global partners.
+        Stay informed with the latest product launches, clinical studies, and industry insights from AACMI and our global partners.
       </p>
     </div>
 
@@ -386,7 +417,7 @@
       <div class="col-md-4">
         <div class="testimonial-card">
           <blockquote data-i18n="test1.quote">
-            "MedCore transformed our radiology department. Their MRI installation and after-sales support have been exceptional."
+            "AACMI transformed our radiology department. Their MRI installation and after-sales support have been exceptional."
           </blockquote>
           <div class="testimonial-author">
             <div class="testimonial-avatar">DR</div>
@@ -414,7 +445,7 @@
       <div class="col-md-4">
         <div class="testimonial-card">
           <blockquote data-i18n="test3.quote">
-            "Fast delivery, professional installation, and responsive support. MedCore is our only choice for medical technology."
+            "Fast delivery, professional installation, and responsive support. AACMI is our only choice for medical technology."
           </blockquote>
           <div class="testimonial-author">
             <div class="testimonial-avatar">SA</div>
@@ -497,7 +528,7 @@
 
     <div class="d-flex flex-wrap justify-content-between align-items-center">
       <p class="footer-copy mb-0" data-i18n="footer.copy">
-        © 2024 MedCore Medical Solutions. All rights reserved.
+        © 2024 AACMI Medical Solutions. All rights reserved.
       </p>
       <p class="footer-copy mb-0" data-i18n="footer.reg">
         Registered Medical Device Distributor · ISO 13485:2016

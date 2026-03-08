@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>News — MedCore</title>
+  <title>News — AACMI</title>
 
   <!-- Bootstrap -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
   <!-- Bootstrap Icons -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
-  <!-- MedCore Styles -->
+  <!-- AACMI Styles -->
   <link rel="stylesheet" href="assets/css/main.css"/>
   <link rel="stylesheet" href="assets/css/news.css"/>
 
@@ -57,8 +57,9 @@
 </a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
-      <ul class="navbar-nav align-items-center gap-1">
+    <div class="collapse navbar-collapse" id="navMenu">
+      <!-- Nav links -->
+      <ul class="navbar-nav align-items-center gap-1 mx-auto">
         <li><a class="nav-link" href="index.html">Home</a></li>
         <li><a class="nav-link" href="about.html">About</a></li>
         <li><a class="nav-link" href="equipment.html">Equipment</a></li>
@@ -66,12 +67,15 @@
         <li><a class="nav-link" href="news.html">News</a></li>
         <li><a class="nav-link active" href="videos.html">Videos</a></li>
         <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
-        <li class="ms-2"><button class="lang-btn" id="langToggle">عربي</button></li>
       </ul>
+      <!-- Separated controls -->
+      <div class="nav-controls d-flex align-items-center gap-2">
+        <div class="nav-divider"></div>
+        <button class="lang-btn" id="langToggle">&#1593;&#1585;&#1576;&#1610;</button>
+      </div>
     </div>
   </div>
 </nav>
-
 
 <!-- ══════════════════════════════════════════════════
      DETAIL HERO
@@ -187,7 +191,7 @@
                 <i class="bi bi-cpu" style="color:var(--teal)"></i> Browse Equipment Catalog
               </a>
               <a href="about.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
-                <i class="bi bi-building" style="color:var(--teal)"></i> About MedCore
+                <i class="bi bi-building" style="color:var(--teal)"></i> About AACMI
               </a>
               <a href="partners.html" style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f2f5;color:var(--navy);text-decoration:none;font-size:.88rem;transition:color .2s;" onmouseover="this.style.color='var(--teal)'" onmouseout="this.style.color='var(--navy)'">
                 <i class="bi bi-people" style="color:var(--teal)"></i> Our Partners
@@ -212,8 +216,9 @@
 <footer>
   <div class="container">
     <div class="row g-4">
+
       <div class="col-lg-4 mb-3">
-        <div class="footer-brand">Med<span>Core</span></div>
+        <div class="footer-brand"><img src="99.jpeg" style="height: 70px;" alt=""></div>
         <p class="footer-desc" data-i18n="footer.desc">
           Advanced medical solutions connecting healthcare providers with world-class technology since 1999.
         </p>
@@ -224,40 +229,49 @@
           <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
         </div>
       </div>
+
       <div class="col-6 col-lg-2">
         <div class="footer-heading" data-i18n="footer.company">Company</div>
-        <a href="about.html"       class="footer-link">About</a>
-        <a href="equipment.html"   class="footer-link">Equipment</a>
-        <a href="partners.html"    class="footer-link">Partners</a>
-        <a href="index.html#news"  class="footer-link">News</a>
-        <a href="contact.html"     class="footer-link">Contact Us</a>
+        <a href="about.html"     class="footer-link" data-i18n="nav.about">About</a>
+        <a href="equipment.html" class="footer-link" data-i18n="nav.equipment">Equipment</a>
+        <a href="partners.html"  class="footer-link" data-i18n="nav.partners">Partners</a>
+        <a href="contact.html"   class="footer-link" data-i18n="nav.contact">Contact Us</a>
       </div>
+
       <div class="col-6 col-lg-2">
         <div class="footer-heading" data-i18n="footer.services">Services</div>
-        <a href="#" class="footer-link">Installation</a>
-        <a href="#" class="footer-link">Maintenance</a>
-        <a href="#" class="footer-link">Training</a>
-        <a href="#" class="footer-link">Consulting</a>
+        <a href="#" class="footer-link" data-i18n="footer.install">Installation</a>
+        <a href="#" class="footer-link" data-i18n="footer.maint">Maintenance</a>
+        <a href="#" class="footer-link" data-i18n="footer.training">Training</a>
+        <a href="#" class="footer-link" data-i18n="footer.consulting">Consulting</a>
       </div>
+
       <div class="col-6 col-lg-2">
         <div class="footer-heading" data-i18n="footer.equipment">Equipment</div>
-        <a href="equipment.html" class="footer-link">Imaging</a>
-        <a href="equipment.html" class="footer-link">Surgical</a>
-        <a href="equipment.html" class="footer-link">Monitoring</a>
-        <a href="equipment.html" class="footer-link">Critical Care</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.imaging">Imaging</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.surgical">Surgical</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.monitoring">Monitoring</a>
+        <a href="equipment.html" class="footer-link" data-i18n="footer.critical">Critical Care</a>
       </div>
+
       <div class="col-6 col-lg-2">
         <div class="footer-heading" data-i18n="footer.legal">Legal</div>
-        <a href="#" class="footer-link">Privacy Policy</a>
-        <a href="#" class="footer-link">Terms of Use</a>
-        <a href="#" class="footer-link">Certifications</a>
+        <a href="#" class="footer-link" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" class="footer-link" data-i18n="footer.terms">Terms of Use</a>
+        <a href="#" class="footer-link" data-i18n="footer.certs">Certifications</a>
       </div>
+
     </div>
+
     <hr class="footer-divider"/>
+
     <div class="d-flex flex-wrap justify-content-between align-items-center">
-      <p class="footer-copy mb-0" data-i18n="footer.copy">© 2024 MedCore Medical Solutions. All rights reserved.</p>
-      <p class="footer-copy mb-0" data-i18n="footer.reg">Registered Medical Device Distributor · ISO 13485:2016</p>
+      <p class="footer-copy mb-0" data-i18n="footer.copy">
+        © 2024 AACMI Medical Solutions. All rights reserved.
+      </p>
+     
     </div>
+
   </div>
 </footer>
 

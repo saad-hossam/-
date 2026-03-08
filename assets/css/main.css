@@ -416,10 +416,35 @@ footer { background: #060e1a; padding: 60px 0 30px; }
   font-size: 14px !important;
   font-weight: 700;
 }
+/* ── NAV CONTROLS (lang + theme — separated from nav links) ── */
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
 
-  @media (min-width: 992px) {
-    .navbar-expand-lg .navbar-nav {
-        flex-direction: row;
-        margin: auto;
-    }
+/* Vertical separator line between nav links and controls */
+.nav-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--border-nav, rgba(139,30,45,0.2));
+  margin: 0 6px;
+  flex-shrink: 0;
+}
+
+/* On mobile collapse: stack controls below links */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-controls {
+    padding: 10px 4px 6px;
+    border-top: 1px solid var(--border, rgba(0,0,0,0.07));
+    width: 100%;
+  }
+  .nav-divider { display: none; }
+
+  [dir="rtl"] .nav-controls { flex-direction: row-reverse; }
 }

@@ -110,9 +110,9 @@
       'stat.partners':      'Global Partners',
       'stat.satisfaction':  '% Client Satisfaction',
       // About
-      'about.label':    'About MedCore',
+      'about.label':    'About AACMI',
       'about.title':    'Advancing Healthcare Through <span>Innovation</span>',
-      'about.desc':     'MedCore has been at the forefront of medical technology distribution and services since 1999. We bridge the gap between world-class medical innovation and healthcare providers who need it most.',
+      'about.desc':     'AACMI has been at the forefront of medical technology distribution and services since 1999. We bridge the gap between world-class medical innovation and healthcare providers who need it most.',
       'about.f1.title': 'ISO Certified Operations',
       'about.f1.desc':  'All our processes meet international quality standards for medical device distribution.',
       'about.f2.title': '24/7 Technical Support',
@@ -182,7 +182,7 @@
       'footer.privacy':    'Privacy Policy',
       'footer.terms':      'Terms of Use',
       'footer.certs':      'Certifications',
-      'footer.copy':       '© 2024 MedCore Medical Solutions. All rights reserved.',
+      'footer.copy':       '© 2024 AACMI Medical Solutions. All rights reserved.',
       'footer.reg':        'Registered Medical Device Distributor · ISO 13485:2016',
     },
 
@@ -211,9 +211,9 @@
       'stat.hospitals':     'مستشفى نخدمها',
       'stat.partners':      'شريك عالمي',
       'stat.satisfaction':  '% رضا العملاء',
-      'about.label':    'عن ميدكور',
+      'about.label':    'عن الشركة العربية الافريقية للصناعات الطبية',
       'about.title':    'نهوض بالرعاية الصحية عبر <span>الابتكار</span>',
-      'about.desc':     'تقف ميدكور في طليعة توزيع وخدمات التكنولوجيا الطبية منذ عام 1999. نحن نجسر الفجوة بين الابتكار الطبي العالمي ومزودي الرعاية الصحية.',
+      'about.desc':     'تقف الشركة العربية الافريقية للصناعات الطبية في طليعة توزيع وخدمات التكنولوجيا الطبية منذ عام 1999. نحن نجسر الفجوة بين الابتكار الطبي العالمي ومزودي الرعاية الصحية.',
       'about.f1.title': 'عمليات معتمدة بالأيزو',
       'about.f1.desc':  'تستوفي جميع عملياتنا معايير الجودة الدولية لتوزيع الأجهزة الطبية.',
       'about.f2.title': 'دعم فني على مدار الساعة',
@@ -278,7 +278,7 @@
       'footer.privacy':    'سياسة الخصوصية',
       'footer.terms':      'شروط الاستخدام',
       'footer.certs':      'الشهادات',
-      'footer.copy':       '© 2024 ميدكور للحلول الطبية. جميع الحقوق محفوظة.',
+      'footer.copy':       '© 2024 الشركة العربية الافريقية للصناعات الطبية للحلول الطبية. جميع الحقوق محفوظة.',
       'footer.reg':        'موزع أجهزة طبية معتمد · ISO 13485:2016',
     }
   };
