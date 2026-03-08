@@ -886,14 +886,46 @@
   .gallery-grid .gallery-item:first-child { grid-column: span 2; grid-row: span 1; }
   .video-grid { grid-template-columns: 1fr; }
   .detail-sidebar { position: static; }
-  .lb-prev { left: 0; } .lb-next { right: 0; }
+
+  /* BUG FIX 10: lb-prev/next were positioned at left:-70px / right:-70px
+     which placed them completely off-screen on tablets/phones.
+     Move them inside the overlay (fixed to viewport edges) on smaller screens */
+  .lb-prev { left: 10px; }
+  .lb-next { right: 10px; }
+  [dir="rtl"] .lb-prev { left: auto; right: 10px; }
+  [dir="rtl"] .lb-next { right: auto; left: 10px; }
 }
 @media (max-width: 767px) {
   .detail-article-body { padding: 28px 22px 36px; }
   .detail-gallery, .detail-videos { padding: 24px 22px 28px; }
-  .detail-tags-share { padding: 18px 22px; }
+  .detail-tags-share { padding: 18px 22px; flex-direction: column; align-items: flex-start; }
   .gallery-grid { grid-template-columns: 1fr 1fr; gap: 6px; }
   .gallery-grid .gallery-item:first-child { grid-column: span 2; }
-  .news-sidebar { max-height: 400px; }
+
+  /* BUG FIX 8: max-height:400px on news-sidebar caused a tiny scrollable
+     box that was hard to use on mobile. Remove fixed height; let it be natural */
+  .news-sidebar { max-height: none; overflow-y: visible; }
   .si-thumb { width: 88px; }
+
+  /* BUG FIX 10 continued: make arrows smaller and reposition on mobile */
+  .lb-prev, .lb-next {
+    width: 40px; height: 40px;
+    font-size: 0.9rem;
+    top: auto;
+    bottom: 80px;
+    transform: none;
+  }
+  .lb-prev { left: 16px; }
+  .lb-next { right: 16px; }
+  [dir="rtl"] .lb-prev { left: auto; right: 16px; }
+  [dir="rtl"] .lb-next { right: auto; left: 16px; }
+  .lb-caption { font-size: 0.75rem; padding: 6px 14px; white-space: normal; text-align: center; max-width: 80vw; }
+}
+
+@media (max-width: 575px) {
+  /* news sidebar items stacked better on very small phones */
+  .si-thumb { width: 76px; }
+  .si-title { font-size: 0.84rem; }
+  .news-featured-title { font-size: 1.25rem; }
+  .news-featured-body { padding: 16px 16px 20px; }
 }

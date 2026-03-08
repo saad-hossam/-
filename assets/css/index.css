@@ -80,17 +80,28 @@
 /* ── ABOUT SECTION ────────────────────────────────────────── */
 #about { background: var(--cream); }
 
+/* BUG FIX 2: Fixed height:520px caused the image to overflow its column
+   on tablets and be too tall on mobile. Use max-height + auto height instead */
 .about-img {
-  width: 100%; height: 520px; object-fit: cover; border-radius: 4px;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
 }
+
+/* BUG FIX 3: about-badge used right:-24px/bottom:-24px causing it to
+   overflow the container and get clipped or cause horizontal scroll on
+   small screens. Clamp it inside bounds on mobile */
 .about-badge {
   position: absolute; bottom: -24px; right: -24px;
   background: var(--navy); color: var(--white);
   padding: 1.6rem 2rem; border-radius: 4px; text-align: center;
   min-width: 160px; box-shadow: 0 16px 40px rgba(10,22,40,0.35);
 }
-[dir="rtl"] .bi-chevron-right::before {content: "\f284";} 
-[dir="rtl"] .bi-chevron-left::before {content: "\f285";} 
+[dir="rtl"] .bi-chevron-right::before {content: "\f284";}
+[dir="rtl"] .bi-chevron-left::before {content: "\f285";}
 
 [dir="rtl"] .about-badge { right: auto; left: -24px; }
 .about-badge-num {
@@ -105,7 +116,6 @@
 [dir="rtl"] .about-badge-txt { letter-spacing: 0; }
 
 .about-feature { display: flex; gap: 1rem; margin-bottom: 1.4rem; }
-/* [dir="rtl"] .about-feature { flex-direction: row-reverse; text-align: right; } */
 .about-feature-icon {
   width: 44px; height: 44px; flex-shrink: 0;
   background: rgba(13,115,119,0.1); border-radius: 50%;
@@ -128,12 +138,38 @@
 #contact .section-label  { color: var(--gold); }
 #contact .section-desc   { color: rgba(255,255,255,0.6); }
 
+/* ── RESPONSIVE ───────────────────────────────────────────── */
+
+/* BUG FIX 5: slide height:92vh with min-height:600px was taller than
+   the full viewport on many phones. Reduced height and min-height for mobile */
+@media (max-width: 991px) {
+  .slide { height: 82vh; min-height: 520px; }
+}
+@media (max-width: 575px) {
+  .slide { height: 75vh; min-height: 460px; }
+
+  /* BUG FIX 6: slide-sub max-width:520px doesn't constrain on small screens
+     but the slide title had no padding, causing text to touch screen edges */
+  .slide-sub { max-width: 100%; font-size: 0.92rem; }
+  .slide-title { font-size: clamp(1.8rem, 7vw, 2.6rem); }
+  .slide-tag { margin-bottom: 0.9rem; }
+
+  /* BUG FIX 3 continued: pull badge inside bounds on small screens */
+  .about-badge {
+    right: 8px;
+    bottom: -12px;
+    padding: 1rem 1.2rem;
+    min-width: 130px;
+  }
+  [dir="rtl"] .about-badge { left: 8px; right: auto; }
+  .about-badge-num { font-size: 2.2rem; }
+}
+
 @media (max-width: 768px) {
+  /* BUG FIX 3: Prevent badge from escaping container on tablets */
   .about-badge { right: 0; bottom: -16px; }
   [dir="rtl"] .about-badge { left: 0; right: auto; }
 }
-/*//////////////////////////////*/
-.navbar-nav{
-  display: flex;
-  margin: auto;
-}
+
+/* BUG FIX 1 duplicate: Remove stray navbar-nav rule from index.css
+   (was also in main.css causing double override) — DO NOT re-add margin:auto */

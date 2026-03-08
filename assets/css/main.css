@@ -34,6 +34,7 @@ body {
   color: var(--text);
   background: var(--white);
   overflow-x: hidden;
+
 }
 
 /* RTL: switch body to Cairo */
@@ -395,17 +396,23 @@ footer { background: #060e1a; padding: 60px 0 30px; }
   .carousel-control-prev,
   .carousel-control-next { display: none; }
 }
-.navbar-nav{
+/* BUG FIX 1: Removed margin:auto — it was overriding justify-content-end,
+   pushing all nav links to center and breaking mobile collapse layout */
+.navbar-nav {
   display: flex;
-  margin: auto;
 }
 
+/* BUG FIX 4: Removed fixed width:90px — it was distorting the logo.
+   Use height only and let width scale naturally */
 .navbar-brand img {
-  height: 70px;
-  width: 90px;
+  height: 60px;
+  width: auto;
+  max-width: 120px;
+  object-fit: contain;
+  display: block;
 }
+
 .navbar-nav .nav-link {
-        
-        font-size: 14px !important;
-        font-weight: 700;
-    }
+  font-size: 14px !important;
+  font-weight: 700;
+}

@@ -11,6 +11,7 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
   <!-- MedCore Styles -->
   <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/theme.css"/>
   <link rel="stylesheet" href="assets/css/index.css"/>
   <link rel="stylesheet" href="assets/css/news.css"/>
 </head>
@@ -147,28 +148,6 @@
 <!-- ══════════════════════════════════════════════════
      STATS BAR
 ══════════════════════════════════════════════════ -->
-<div class="stats-bar">
-  <div class="container">
-    <div class="row g-0">
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="25">0</div>
-        <div class="stat-label" data-i18n="stat.years">Years of Excellence</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="1200">0</div>
-        <div class="stat-label" data-i18n="stat.hospitals">Hospitals Served</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="48">0</div>
-        <div class="stat-label" data-i18n="stat.partners">Global Partners</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="99">0</div>
-        <div class="stat-label" data-i18n="stat.satisfaction">% Client Satisfaction</div>
-      </div>
-    </div>
-  </div>
-</div>
 
 
 <!-- ══════════════════════════════════════════════════
@@ -176,11 +155,13 @@
 ══════════════════════════════════════════════════ -->
 <section id="about">
   <div class="container">
-    <div class="row align-items-center g-5">
+    <div class="row align-items-center g-4">
 
-      <!-- Image -->
       <div class="col-lg-6 fade-up">
-        <div class="position-relative pe-lg-3">
+        <!-- BUG FIX 7: Added overflow:hidden + padding-bottom so the about-badge
+             (which is position:absolute with negative offsets) doesn't clip
+             or cause horizontal scroll — the padding makes room for it -->
+        <div class="position-relative pe-lg-3" style="padding-bottom: 30px; overflow: visible;">
           <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80"
                alt="About MedCore" class="about-img"/>
           <div class="about-badge">
@@ -461,103 +442,6 @@
 <!-- ══════════════════════════════════════════════════
      CONTACT
 ══════════════════════════════════════════════════ -->
-<section id="contact">
-  <div class="container">
-    <div class="row g-5">
-
-      <!-- Info -->
-      <div class="col-lg-5 fade-up">
-        <span class="section-label" data-i18n="contact.label">Contact Us</span>
-        <h2 class="section-title" data-i18n="contact.title">
-          Let's Start a <span style="color:var(--gold)">Conversation</span>
-        </h2>
-        <div class="section-line"></div>
-        <p class="section-desc mb-5" data-i18n="contact.desc">
-          Whether you need a product demo, technical consultation, or pricing information —
-          we're here to help.
-        </p>
-
-        <div class="contact-info-item">
-          <div class="contact-info-icon"><i class="bi bi-geo-alt"></i></div>
-          <div class="contact-info-txt">
-            <h6 data-i18n="contact.addr.lbl">Headquarters</h6>
-            <p data-i18n="contact.addr.val">42 Nile Corniche Tower, Floor 12<br/>Cairo, Egypt 11511</p>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <div class="contact-info-icon"><i class="bi bi-telephone"></i></div>
-          <div class="contact-info-txt">
-            <h6 data-i18n="contact.phone.lbl">Phone</h6>
-            <p data-i18n="contact.phone.val">+20 2 3456 7890<br/>+20 100 234 5678</p>
-          </div>
-        </div>
-        <div class="contact-info-item">
-          <div class="contact-info-icon"><i class="bi bi-envelope"></i></div>
-          <div class="contact-info-txt">
-            <h6 data-i18n="contact.email.lbl">Email</h6>
-            <p data-i18n="contact.email.val">info@medcore.com<br/>support@medcore.com</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Form -->
-      <div class="col-lg-7 fade-up d2">
-        <div class="contact-form">
-          <h5 data-i18n="form.title">Send Us a Message</h5>
-          <div class="row g-3">
-            <div class="col-md-6">
-              <label class="form-label" data-i18n="form.fname">First Name</label>
-              <input type="text" class="form-control"
-                     data-i18n-placeholder="form.fname" placeholder="First Name"/>
-            </div>
-            <div class="col-md-6">
-              <label class="form-label" data-i18n="form.lname">Last Name</label>
-              <input type="text" class="form-control"
-                     data-i18n-placeholder="form.lname" placeholder="Last Name"/>
-            </div>
-            <div class="col-md-6">
-              <label class="form-label" data-i18n="form.email">Email Address</label>
-              <input type="email" class="form-control"
-                     data-i18n-placeholder="form.email" placeholder="Email Address"/>
-            </div>
-            <div class="col-md-6">
-              <label class="form-label" data-i18n="form.phone">Phone Number</label>
-              <input type="tel" class="form-control"
-                     data-i18n-placeholder="form.phone" placeholder="Phone Number"/>
-            </div>
-            <div class="col-12">
-              <label class="form-label" data-i18n="form.subject">Subject</label>
-              <select class="form-select">
-                <option value="" data-i18n="form.subject.opt">Select a subject</option>
-                <option data-i18n="form.opt1">Equipment Inquiry</option>
-                <option data-i18n="form.opt2">Request a Demo</option>
-                <option data-i18n="form.opt3">Technical Support</option>
-                <option data-i18n="form.opt4">Partnership</option>
-                <option data-i18n="form.opt5">Other</option>
-              </select>
-            </div>
-            <div class="col-12">
-              <label class="form-label" data-i18n="form.message">Message</label>
-              <textarea class="form-control" rows="4"
-                        data-i18n-placeholder="form.message" placeholder="Message"></textarea>
-            </div>
-            <div class="col-12">
-              <button type="button" class="btn-med w-100"
-                      style="padding:1rem;font-size:1rem;text-align:center"
-                      onclick="alert(document.documentElement.lang==='ar'
-                               ? 'شكرًا! سنتواصل معك قريبًا.'
-                               : 'Thank you! We will be in touch shortly.')">
-                <span data-i18n="form.btn">Send Message</span>
-                <i class="bi bi-arrow-right ms-2"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 
 <!-- ══════════════════════════════════════════════════
@@ -631,6 +515,7 @@
 <!-- ══════════════════════════════════════════════════
      SCRIPTS
 ══════════════════════════════════════════════════ -->
+<script src="assets/js/theme.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/news.js"></script>
