@@ -245,13 +245,16 @@ border-radius: 49%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+  background-color: #8b1e2d;
+  padding: 10px 0;
+  border-radius: 50px;
 }
 .home-equip-filter-wrap::-webkit-scrollbar { display: none; }
 
 .home-equip-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 40px;
   justify-content: center;
   padding-bottom: 4px;
 }
