@@ -102,7 +102,7 @@
       'slide2.title': 'State-of-the-Art <em>Diagnostic</em> Imaging',
       'slide2.sub':   'Our imaging solutions provide unprecedented clarity, enabling faster and more accurate diagnoses for better patient outcomes.',
       'slide2.btn1':  'View products',
-      'slide2.btn2':  'Request Demo',
+      'slide2.btn2':  'Contact Us',
       'slide3.tag':   'Trusted Global Partners',
       'slide3.title': 'Partnering with the <em>World\'s Best</em> Medical Brands',
       'slide3.sub':   'Exclusive distribution agreements with leading global manufacturers ensure you receive only the highest quality medical technology.',
