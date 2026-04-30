@@ -265,7 +265,7 @@ body {
 .section-label { color: var(--crimson) !important; }
 .section-title { color: var(--text-primary) !important; }
 .section-title span { color: var(--crimson) !important; }
-.section-desc { color: var(--text-secondary) !important; }
+.section-desc { color: var(--text-nav) !important; }
 .section-line {
   background: linear-gradient(90deg, var(--crimson), var(--gold)) !important;
 }
@@ -826,9 +826,6 @@ section { background: var(--bg-body); }
    ══════════════════════════════════════════════════════════════ */
 #about, #equipment, #news-section, #partners-section, #testimonials {
   background: var(--bg-body) !important;
-}
-.about-img-wrap, .about-img {
-  /* no bg change needed */
 }
 
 /* ══════════════════════════════════════════════════════════════

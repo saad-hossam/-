@@ -270,7 +270,7 @@
 [dir="rtl"] .nf-meta { flex-direction: row-reverse; }
 
 /* ── VIDEO LIBRARY ──────────────────────────────────────────── */
-.vlib-page { padding: 72px 0 100px; background: var(--navy); position: relative; }
+.vlib-page { padding: 72px 0 100px;  position: relative; }
 .vlib-page::before {
   content: ''; position: absolute; inset: 0;
   background-image:
@@ -279,7 +279,7 @@
   background-size: 55px 55px;
 }
 .vlib-page .filter-bar-sticky {
-  background: rgba(10,22,40,.95); border-color: rgba(255,255,255,.07);
+   border-color: rgba(255,255,255,.07);
 }
 .vlib-page .ftab { border-color: rgba(255,255,255,.15); color: rgba(255,255,255,.45); }
 .vlib-page .ftab:hover { border-color: var(--teal); color: var(--teal); }

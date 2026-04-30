@@ -245,7 +245,7 @@ border-radius: 49%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
-  background-color: #8b1e2d;
+  /* background-color: #cbc2c3; */
   padding: 10px 0;
   border-radius: 50px;
 }
@@ -266,19 +266,21 @@ border-radius: 49%;
   padding: 7px 18px;
   border: 1px solid rgba(255,255,255,0.12);
   border-radius: 30px;
-  background: rgba(255,255,255,0.04);
-  color: rgba(255,255,255,0.55);
+  /* background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.55); */
   font-size: .78rem;
   font-weight: 600;
   letter-spacing: .5px;
   cursor: pointer;
   transition: all .22s ease;
   white-space: nowrap;
+    border-color: rgba(255,255,255,0.25);
+
 }
 .home-equip-btn:hover {
   border-color: rgba(255,255,255,0.25);
-  color: rgba(255,255,255,0.85);
-  background: rgba(255,255,255,0.08);
+  /* color: rgba(255,255,255,0.85); */
+  /* background: rgba(255,255,255,0.08); */
 }
 .home-equip-btn.active {
   background: var(--crimson, #8b1e2d);
@@ -293,7 +295,7 @@ border-radius: 49%;
   min-width: 20px;
   height: 18px;
   padding: 0 6px;
-  background: rgba(255,255,255,0.12);
+  /* background: rgba(255,255,255,0.12); */
   border-radius: 10px;
   font-size: .65rem;
   font-weight: 700;
