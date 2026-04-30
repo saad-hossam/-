@@ -1,5 +1,5 @@
 /* ============================================================
-   MedCore — news.js
+   aacmi — news.js
    News section + News Detail page functionality
    ============================================================ */
 
@@ -8,8 +8,11 @@ const NEWS_DATA = [
   {
     id: 1,
     category: 'Product Launch',
-    title: 'MedCore Introduces Next-Generation 3T MRI Scanner with AI Diagnostics',
+    categoryAr: 'إطلاق منتج',
+    title: 'aacmi Introduces Next-Generation 3T MRI Scanner with AI Diagnostics',
+    titleAr: 'ميدكور تقدم جهاز الرنين المغناطيسي 3T من الجيل التالي مع التشخيص بالذكاء الاصطناعي',
     desc:  'Our latest MRI platform combines ultra-high-field imaging with real-time AI-assisted diagnostics, cutting scan times by 40%.',
+    descAr: 'منصتنا الأحدث للرنين المغناطيسي تجمع بين التصوير عالي الحقل والتشخيص المساعد بالذكاء الاصطناعي في الوقت الفعلي، مما يقلل من أوقات الفحص بنسبة 40%.',
     date:  'December 12, 2024',
     views: '4.2K',
     readTime: '5 min read',
@@ -17,7 +20,7 @@ const NEWS_DATA = [
     hasVideo: true,
     videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
     body: `
-      <p class="lead-text">The medical imaging landscape is undergoing a profound transformation, and MedCore is at the forefront of this revolution with the introduction of our most advanced MRI scanner to date.</p>
+      <p class="lead-text">The medical imaging landscape is undergoing a profound transformation, and aacmi is at the forefront of this revolution with the introduction of our most advanced MRI scanner to date.</p>
       <p>Our engineering teams have spent three years developing this platform, integrating machine learning algorithms directly into the scanner's firmware. The result is a system that not only captures images of unprecedented clarity but interprets them in real time.</p>
       <h3>AI-Powered Workflow Integration</h3>
       <p>At the core of the new scanner is our proprietary NeuraScan™ AI engine, trained on over 2 million anonymized clinical scans. The system can flag anomalies, prioritize urgent findings, and even suggest differential diagnoses — all within seconds of scan completion.</p>
@@ -25,7 +28,18 @@ const NEWS_DATA = [
       <p>The system's whisper-quiet bore design reduces patient anxiety significantly, while the adaptive gradient system has cut average scan times by 40% without compromising image resolution. For pediatric and claustrophobic patients, this is a game-changing improvement.</p>
       <h3>Technical Specifications at a Glance</h3>
       <p>The scanner boasts a 70cm bore diameter, a peak gradient strength of 80 mT/m, and a slew rate of 200 T/m/s. Its helium-free magnet design eliminates the single largest maintenance concern for most radiology departments.</p>
-      <p>MedCore will be rolling out installations across partner hospitals in Egypt, Saudi Arabia, and the UAE starting Q1 2025, with full regional availability by mid-year.</p>
+      <p>aacmi will be rolling out installations across partner hospitals in Egypt, Saudi Arabia, and the UAE starting Q1 2025, with full regional availability by mid-year.</p>
+    `,
+    bodyAr: `
+      <p class="lead-text">يشهد مجال التصوير الطبي تحولاً عميقاً، وميدكور في طليعة هذه الثورة مع تقديم أكثر أجهزة الرنين المغناطيسي تقدماً حتى الآن.</p>
+      <p>قضت فرق الهندسة لدينا ثلاث سنوات في تطوير هذه المنصة، مع دمج خوارزميات التعلم الآلي مباشرة في البرمجيات الثابتة للجهاز. النتيجة هي نظام لا يلتقط صوراً بجودة غير مسبوقة فحسب، بل يفسرها في الوقت الفعلي.</p>
+      <h3>دمج سير العمل مدعوم بالذكاء الاصطناعي</h3>
+      <p>في قلب الجهاز الجديد محرك NeuraScan™ الذكي الخاص بنا، المدرب على أكثر من مليوني فحص سريري مجهول الهوية. يمكن للنظام تحديد الشذوذ، تحديد الأولويات للنتائج العاجلة، وحتى اقتراح التشخيصات التفريقية — كل ذلك خلال ثوانٍ من اكتمال الفحص.</p>
+      <blockquote>"هذا ليس تحسيناً تدريجياً فحسب. يمثل مزيج قوة الحقل ودمج الذكاء الاصطناعي قفزة جيلية في ما يمكن للمستشفيات تحقيقه." — د. يوسف إبراهيم، رئيس قسم الأشعة</blockquote>
+      <p>يقلل تصميم الفتحة الهادئة للجهاز من قلق المرضى بشكل كبير، بينما قطع النظام التدرجي التكيفي متوسط أوقات الفحص بنسبة 40% دون المساس بدقة الصورة. بالنسبة للمرضى الأطفال والمصابين بالرهاب من الأماكن المغلقة، هذا تحسين يغير قواعد اللعبة.</p>
+      <h3>المواصفات التقنية على نظرة واحدة</h3>
+      <p>يتميز الجهاز بقطر فتحة 70 سم، وقوة تدرج ذروة 80 ميغا تيسلا/م، ومعدل دوران 200 تي/م/ث. يلغي تصميم المغناطيس الخالي من الهيليوم أكبر مخاوف الصيانة لمعظم أقسام الأشعة.</p>
+      <p>ستقوم ميدكور بطرح عمليات التثبيت عبر مستشفيات الشركاء في مصر والسعودية والإمارات اعتباراً من الربع الأول من عام 2025، مع توفر إقليمي كامل بحلول منتصف العام.</p>
     `,
     gallery: [
       { src: 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=900&q=80',  caption: 'MRI Scanner — Wide View' },
@@ -53,8 +67,11 @@ const NEWS_DATA = [
   {
     id: 2,
     category: 'Partnership',
-    title: 'MedCore Signs Exclusive Distribution Agreement with Siemens Healthineers',
+    categoryAr: 'شراكة',
+    title: 'aacmi Signs Exclusive Distribution Agreement with Siemens Healthineers',
+    titleAr: 'ميدكور توقع اتفاقية توزيع حصرية مع سيمنز هيلثينيرز',
     desc:  'A landmark deal covering 14 countries across North Africa and the Levant, expanding our portfolio with Siemens\' full diagnostic imaging range.',
+    descAr: 'صفقة تاريخية تغطي 14 دولة عبر شمال أفريقيا والشام، توسع محفظتنا بمجموعة التصوير التشخيصي الكاملة من سيمنز.',
     date:  'November 28, 2024',
     views: '3.1K',
     readTime: '4 min read',
@@ -62,13 +79,22 @@ const NEWS_DATA = [
     hasVideo: false,
     videoUrl: null,
     body: `
-      <p class="lead-text">In the most significant business development in MedCore's 25-year history, we have signed a comprehensive distribution agreement that redefines our market position across the region.</p>
-      <p>The agreement grants MedCore exclusive distribution rights for Siemens Healthineers' complete diagnostic imaging portfolio across 14 countries, spanning North Africa, the Levant, and parts of the Gulf region.</p>
+      <p class="lead-text">In the most significant business development in aacmi's 25-year history, we have signed a comprehensive distribution agreement that redefines our market position across the region.</p>
+      <p>The agreement grants aacmi exclusive distribution rights for Siemens Healthineers' complete diagnostic imaging portfolio across 14 countries, spanning North Africa, the Levant, and parts of the Gulf region.</p>
       <h3>What the Partnership Covers</h3>
       <p>The deal encompasses CT scanners, MRI systems, X-ray equipment, ultrasound devices, and the full range of Siemens' laboratory diagnostics equipment. It also includes access to Siemens' AI-Rad Companion platform and their Teamplay digital health services.</p>
-      <blockquote>"This partnership is the culmination of years of shared vision between our teams. MedCore's deep regional expertise and Siemens' world-class technology create a combination that will genuinely improve patient outcomes." — Regional Director, Siemens Healthineers MENA</blockquote>
+      <blockquote>"This partnership is the culmination of years of shared vision between our teams. aacmi's deep regional expertise and Siemens' world-class technology create a combination that will genuinely improve patient outcomes." — Regional Director, Siemens Healthineers MENA</blockquote>
       <p>Beyond distribution, the agreement includes joint training programmes, co-investment in regional service centres, and a shared commitment to building local biomedical engineering capacity.</p>
-      <p>MedCore will establish five new Siemens-certified service hubs across the covered region, creating over 200 specialized technical roles over the next three years.</p>
+      <p>aacmi will establish five new Siemens-certified service hubs across the covered region, creating over 200 specialized technical roles over the next three years.</p>
+    `,
+    bodyAr: `
+      <p class="lead-text">في أكبر تطور تجاري في تاريخ ميدكور البالغ 25 عاماً، وقعنا اتفاقية توزيع شاملة تعيد تعريف موقعنا في السوق عبر المنطقة.</p>
+      <p>تمنح الاتفاقية ميدكور حقوق التوزيع الحصرية لمحفظة التصوير التشخيصي الكاملة من سيمنز هيلثينيرز عبر 14 دولة، تشمل شمال أفريقيا والشام وأجزاء من منطقة الخليج.</p>
+      <h3>ما تغطيه الشراكة</h3>
+      <p>تشمل الصفقة أجهزة التصوير المقطعي، أنظمة الرنين المغناطيسي، معدات الأشعة السينية، أجهزة الموجات فوق الصوتية، ومجموعة معدات التشخيص المخبري الكاملة من سيمنز. كما تشمل الوصول إلى منصة AI-Rad Companion من سيمنز وخدمات الصحة الرقمية Teamplay.</p>
+      <blockquote>"هذه الشراكة هي ذروة سنوات من الرؤية المشتركة بين فرقنا. الخبرة الإقليمية العميقة لميدكور وتكنولوجيا سيمنز العالمية تخلق مزيجاً سيحسن حقاً نتائج المرضى." — المدير الإقليمي، سيمنز هيلثينيرز الشرق الأوسط وشمال أفريقيا</blockquote>
+      <p>خارج التوزيع، تشمل الاتفاقية برامج تدريب مشتركة، استثماراً مشتركاً في مراكز الخدمة الإقليمية، والالتزام المشترك ببناء القدرة الهندسية الحيوية المحلية.</p>
+      <p>ستنشئ ميدكور خمسة مراكز خدمة معتمدة من سيمنز عبر المنطقة المغطاة، مما يخلق أكثر من 200 وظيفة فنية متخصصة خلال السنوات الثلاث القادمة.</p>
     `,
     gallery: [
       { src: 'https://images.unsplash.com/photo-1551076805-e1869033e561?w=900&q=80', caption: 'Signing Ceremony' },
@@ -82,7 +108,7 @@ const NEWS_DATA = [
     id: 3,
     category: 'Training',
     title: 'Annual Biomedical Engineering Summit 2024 Draws 800 Attendees',
-    desc:  'MedCore\'s flagship training event brought together clinical engineers, radiologists, and technologists for three days of workshops and certifications.',
+    desc:  'aacmi\'s flagship training event brought together clinical engineers, radiologists, and technologists for three days of workshops and certifications.',
     date:  'November 5, 2024',
     views: '2.7K',
     readTime: '3 min read',
@@ -90,7 +116,7 @@ const NEWS_DATA = [
     hasVideo: true,
     videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
     body: `
-      <p class="lead-text">The MedCore Biomedical Engineering Summit has grown from a modest regional gathering to the Arab world's premier medical technology education event — and 2024 was its most successful edition yet.</p>
+      <p class="lead-text">The aacmi Biomedical Engineering Summit has grown from a modest regional gathering to the Arab world's premier medical technology education event — and 2024 was its most successful edition yet.</p>
       <p>Held over three days at the Cairo International Convention Centre, the summit attracted 800 registered attendees from 22 countries, including biomedical engineers, clinical specialists, hospital directors, and healthcare IT professionals.</p>
       <h3>Workshops and Certification Tracks</h3>
       <p>This year's programme featured 36 distinct workshops spanning six tracks: Diagnostic Imaging, Critical Care Technology, Laboratory Automation, Healthcare Cybersecurity, Clinical AI, and Equipment Lifecycle Management.</p>
@@ -115,7 +141,7 @@ const NEWS_DATA = [
   {
     id: 4,
     category: 'Clinical',
-    title: 'Cairo University Hospital Reports 35% Faster ICU Response Using MedCore Monitoring',
+    title: 'Cairo University Hospital Reports 35% Faster ICU Response Using aacmi Monitoring',
     desc:  'A 12-month clinical study demonstrates dramatic improvements in early warning detection and clinical response times.',
     date:  'October 18, 2024',
     views: '1.9K',
@@ -125,10 +151,10 @@ const NEWS_DATA = [
     videoUrl: null,
     body: `
       <p class="lead-text">Data from a comprehensive 12-month clinical evaluation at Cairo University Hospital's 64-bed ICU delivers compelling evidence of the life-saving impact of advanced patient monitoring systems.</p>
-      <p>The study, conducted by an independent team of intensivists and clinical informatics specialists, compared patient outcomes before and after deployment of MedCore's integrated monitoring ecosystem.</p>
+      <p>The study, conducted by an independent team of intensivists and clinical informatics specialists, compared patient outcomes before and after deployment of aacmi's integrated monitoring ecosystem.</p>
       <h3>Key Clinical Findings</h3>
       <p>The most striking result was a 35% reduction in average clinical response time to deteriorating patients. The monitoring system's predictive early-warning algorithm flagged patient deterioration an average of 18 minutes before conventional vital sign thresholds would have been crossed.</p>
-      <blockquote>"In intensive care, 18 minutes is the difference between a routine intervention and a crisis. The MedCore system has fundamentally changed how our nurses and physicians engage with patient data." — Dr. Maha Abdel-Rahman, ICU Director</blockquote>
+      <blockquote>"In intensive care, 18 minutes is the difference between a routine intervention and a crisis. The aacmi system has fundamentally changed how our nurses and physicians engage with patient data." — Dr. Maha Abdel-Rahman, ICU Director</blockquote>
     `,
     gallery: [
       { src: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900&q=80', caption: 'ICU Monitoring Station' },
@@ -140,7 +166,7 @@ const NEWS_DATA = [
   {
     id: 5,
     category: 'Innovation',
-    title: 'MedCore R&D Lab Develops Portable Ultrasound with 5G Remote Diagnostics',
+    title: 'aacmi R&D Lab Develops Portable Ultrasound with 5G Remote Diagnostics',
     desc:  'A handheld ultrasound device that streams live imaging to remote specialists via 5G, enabling real-time consultation anywhere in the country.',
     date:  'October 2, 2024',
     views: '5.6K',
@@ -149,7 +175,7 @@ const NEWS_DATA = [
     hasVideo: true,
     videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
     body: `
-      <p class="lead-text">From the MedCore Innovation Lab comes a device that could fundamentally change how diagnostic imaging reaches underserved communities: a pocket-sized ultrasound probe with built-in 5G connectivity and AI guidance.</p>
+      <p class="lead-text">From the aacmi Innovation Lab comes a device that could fundamentally change how diagnostic imaging reaches underserved communities: a pocket-sized ultrasound probe with built-in 5G connectivity and AI guidance.</p>
       <p>The device, weighing just 340 grams, connects to any smartphone or tablet and transmits live, high-definition ultrasound imaging to remote specialists with sub-100ms latency over 5G networks.</p>
       <h3>Bridging the Diagnostic Gap</h3>
       <p>In rural areas of Egypt and across much of Africa, access to ultrasound diagnosis has historically meant a journey of hours to the nearest equipped hospital. This device changes that equation entirely — a trained nurse or even a community health worker can perform a scan and have it reviewed in real time by a specialist hundreds of kilometres away.</p>
@@ -199,51 +225,62 @@ const NEWS_DATA = [
   const section = document.getElementById('newsSectionWrapper');
   if (!section) return;
 
+  const t = window.translations ? window.translations[window.currentLang] : {};
   let activeId = NEWS_DATA[0].id;
 
   function renderFeatured(news) {
+    const t = window.translations ? window.translations[window.currentLang] : {};
+    const isAr = window.currentLang === 'ar';
+    const title = isAr ? (news.titleAr || news.title) : news.title;
+    const desc = isAr ? (news.descAr || news.desc) : news.desc;
+    const category = isAr ? (news.categoryAr || news.category) : news.category;
     return `
       <div class="news-featured" onclick="goToDetail(${news.id})">
         <div class="news-featured-thumb">
-          <img src="${news.thumb}" alt="${news.title}" loading="lazy"/>
+          <img src="${news.thumb}" alt="${title}" loading="lazy"/>
           <div class="news-play-overlay">
             <div class="news-play-btn ${!news.hasVideo ? 'hidden' : ''}">
               <i class="bi ${news.hasVideo ? 'bi-play-fill' : 'bi-newspaper'}" style="margin-left:${news.hasVideo?'3px':'0'}"></i>
             </div>
           </div>
-          <span class="news-cat-pill">${news.category}</span>
-          ${news.hasVideo ? `<span class="news-duration"><i class="bi bi-play-circle me-1"></i>Video</span>` : ''}
+          <span class="news-cat-pill">${category}</span>
+          ${news.hasVideo ? `<span class="news-duration"><i class="bi bi-play-circle me-1"></i>${t['news.video'] || 'Video'}</span>` : ''}
         </div>
         <div class="news-featured-body">
           <div class="news-meta">
             <span class="news-meta-date"><i class="bi bi-calendar3 me-1"></i>${news.date}</span>
-            <span class="news-meta-views"><i class="bi bi-eye"></i>${news.views} views</span>
+            <span class="news-meta-views"><i class="bi bi-eye"></i>${news.views} ${t['news.views'] || 'views'}</span>
             <span class="news-meta-views"><i class="bi bi-clock"></i>${news.readTime}</span>
           </div>
-          <h3 class="news-featured-title">${news.title}</h3>
-          <p class="news-featured-desc">${news.desc}</p>
+          <h3 class="news-featured-title">${title}</h3>
+          <p class="news-featured-desc">${desc}</p>
           <a href="news-detail.html?id=${news.id}" class="news-read-more" onclick="event.stopPropagation()">
-            Read Full Story <i class="bi bi-arrow-right"></i>
+            ${t['news.readmore'] || 'Read Full Story'} <i class="bi bi-arrow-right"></i>
           </a>
         </div>
       </div>`;
   }
 
   function renderSidebar() {
-    return NEWS_DATA.map(n => `
+    const isAr = window.currentLang === 'ar';
+    return NEWS_DATA.map(n => {
+      const title = isAr ? (n.titleAr || n.title) : n.title;
+      const category = isAr ? (n.categoryAr || n.category) : n.category;
+      return `
       <div class="news-sidebar-item ${n.id === activeId ? 'active' : ''}"
            onclick="selectNews(${n.id})"
            data-news-id="${n.id}">
         <div class="si-thumb">
-          <img src="${n.thumb}" alt="${n.title}" loading="lazy"/>
+          <img src="${n.thumb}" alt="${title}" loading="lazy"/>
           <div class="si-play"><i class="bi bi-play-circle-fill"></i></div>
         </div>
         <div class="si-body">
-          <div class="si-cat">${n.category}</div>
-          <div class="si-title">${n.title}</div>
+          <div class="si-cat">${category}</div>
+          <div class="si-title">${title}</div>
           <div class="si-date"><i class="bi bi-calendar3"></i>${n.date}</div>
         </div>
-      </div>`).join('');
+      </div>`;
+    }).join('');
   }
 
   function renderAll(id) {
@@ -282,8 +319,8 @@ const NEWS_DATA = [
       <div class="col-lg-4">
         <div class="news-sidebar">
           <div class="sidebar-header">
-            <span><i class="bi bi-collection-play me-2"></i>Latest News</span>
-            <small>${NEWS_DATA.length} articles</small>
+            <span><i class="bi bi-collection-play me-2"></i>${t['news.latest'] || 'Latest News'}</span>
+            <small>${NEWS_DATA.length} ${t['news.articles'] || 'articles'}</small>
           </div>
           <div id="newsSidebar">${renderSidebar()}</div>
         </div>
@@ -298,6 +335,7 @@ const NEWS_DATA = [
   window.goToDetail = function(id) {
     window.location.href = `news-detail.html?id=${id}`;
   };
+  window.newsRender = () => renderAll(activeId);
 })();
 
 /* ── NEWS DETAIL PAGE ─────────────────────────────────────── */
@@ -310,15 +348,19 @@ const NEWS_DATA = [
   const id     = parseInt(params.get('id')) || 1;
   const news   = NEWS_DATA.find(n => n.id === id) || NEWS_DATA[0];
   const others = NEWS_DATA.filter(n => n.id !== id);
+  const isAr   = window.currentLang === 'ar';
 
   /* Update page title */
-  document.title = `${news.title} — MedCore`;
+  const pageTitle = isAr ? (news.titleAr || news.title) : news.title;
+  document.title = `${pageTitle} — AACMI`;
 
   /* Hero */
-  document.getElementById('detailCat').textContent   = news.category;
-  document.getElementById('detailTitle').textContent = news.title;
+  const category = isAr ? (news.categoryAr || news.category) : news.category;
+  const title = isAr ? (news.titleAr || news.title) : news.title;
+  document.getElementById('detailCat').textContent   = category;
+  document.getElementById('detailTitle').textContent = title;
   document.getElementById('detailDate').textContent  = news.date;
-  document.getElementById('detailViews').textContent = `${news.views} views`;
+  document.getElementById('detailViews').textContent = `${news.views} ${window.translations ? window.translations[window.currentLang]['news.views'] || 'views' : 'views'}`;
   document.getElementById('detailRead').textContent  = news.readTime;
 
   /* Hero bg image */
@@ -343,7 +385,7 @@ const NEWS_DATA = [
 
   /* Article body */
   const bodyEl = document.getElementById('detailBody');
-  if (bodyEl) bodyEl.innerHTML = news.body;
+  if (bodyEl) bodyEl.innerHTML = isAr ? (news.bodyAr || news.body) : news.body;
 
   /* Gallery */
   const galleryEl = document.getElementById('detailGallery');

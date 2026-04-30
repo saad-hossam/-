@@ -14,6 +14,10 @@
   <link rel="stylesheet" href="assets/css/theme.css"/>
   <link rel="stylesheet" href="assets/css/index.css"/>
   <link rel="stylesheet" href="assets/css/news.css"/>
+  <link rel="stylesheet" href="assets/css/categories.css"/>
+  <link rel="stylesheet" href="assets/css/partners.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+
 </head>
 <body>
 
@@ -30,13 +34,26 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <!-- Nav links -->
       <ul class="navbar-nav align-items-center gap-1 mx-auto">
-        <li><a class="nav-link" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="about.html">About</a></li>
-        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
-        <li><a class="nav-link" href="partners.html">Partners</a></li>
-        <li><a class="nav-link" href="news.html">News</a></li>
-        <li><a class="nav-link active" href="videos.html">Videos</a></li>
-        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li><a class="nav-link active" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+        <!-- Products + Categories dropdown -->
+        <li class="nav-dropdown" id="navProducts">
+          <a class="nav-link nav-dropdown-toggle" href="categories.html" data-i18n="nav.products">
+            Products <i class="bi bi-chevron-down dd-caret"></i>
+          </a>
+          <div class="cat-dropdown" id="catDropdown">
+            <div class="cat-dropdown-grid" id="ddCatGrid">
+              <!-- filled by JS -->
+            </div>
+            <div class="cat-dropdown-footer">
+              <a href="categories.html" data-i18n="nav.categories">View All Categories <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav-link" href="partners.html" data-i18n="nav.partners">Partners</a></li>
+        <li><a class="nav-link" href="news.html" data-i18n="nav.news">News</a></li>
+        <li><a class="nav-link" href="videos.html" data-i18n="nav.videos">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
       </ul>
       <!-- Separated controls -->
       <div class="nav-controls d-flex align-items-center gap-2">
@@ -55,7 +72,7 @@
        data-bs-ride="carousel" data-bs-interval="5500">
 
     <!-- Indicators -->
-    <div class="carousel-indicators">
+    <div class="carousel-indicators  ">
       <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
       <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
       <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
@@ -70,7 +87,7 @@
         <div class="slide-content">
           <div class="container">
             <div class="col-lg-7">
-              <span class="slide-tag" data-i18n="slide1.tag">Advanced Healthcare Technology</span>
+              <!-- <span class="slide-tag" data-i18n="slide1.tag">Advanced Healthcare Technology</span> -->
               <h1 class="slide-title" data-i18n="slide1.title">
                 Precision Medicine for <em>Tomorrow's</em> World
               </h1>
@@ -79,8 +96,8 @@
                 across the region with unmatched clinical expertise.
               </p>
               <div class="d-flex flex-wrap gap-3">
-                <a href="equipment.html" class="btn-med" data-i18n="slide1.btn1">Explore Equipment</a>
-                <a href="about.html"     class="btn-out" data-i18n="slide1.btn2">Our Story</a>
+               <a href="equipment.html" class="btn-med" data-i18n="slide2.btn1">View Equipment</a>
+                <a href="contact.html"   class="btn-out" data-i18n="slide2.btn2">Contact Us </a>
               </div>
             </div>
           </div>
@@ -127,8 +144,8 @@
                 receive only the highest quality medical technology.
               </p>
               <div class="d-flex flex-wrap gap-3">
-                <a href="partners.html" class="btn-med" data-i18n="slide3.btn1">Our Partners</a>
-                <a href="contact.html"  class="btn-out" data-i18n="slide3.btn2">Get In Touch</a>
+                 <a href="equipment.html" class="btn-med" data-i18n="slide2.btn1">View Equipment</a>
+                <a href="contact.html"   class="btn-out" data-i18n="slide2.btn2">Contact Us </a>
               </div>
             </div>
           </div>
@@ -153,28 +170,6 @@
 <!-- ══════════════════════════════════════════════════
      STATS BAR
 ══════════════════════════════════════════════════ -->
-<div class="stats-bar">
-  <div class="container">
-    <div class="row g-0">
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="25">0</div>
-        <div class="stat-label" data-i18n="stat.years">Years of Excellence</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="1200">0</div>
-        <div class="stat-label" data-i18n="stat.hospitals">Hospitals Served</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="48">0</div>
-        <div class="stat-label" data-i18n="stat.partners">Global Partners</div>
-      </div>
-      <div class="col-6 col-md-3 stat-item py-2">
-        <div class="stat-num" data-count="99">0</div>
-        <div class="stat-label" data-i18n="stat.satisfaction">% Client Satisfaction</div>
-      </div>
-    </div>
-  </div>
-</div>
 
 
 <!-- ══════════════════════════════════════════════════
@@ -257,98 +252,49 @@
       </p>
     </div>
 
-    <div class="row g-4">
-
-      <div class="col-md-6 col-lg-4 fade-up d1">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=600&q=80" alt="MRI"/>
-            <span class="equip-card-badge">Imaging</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>3T MRI Scanner</h5>
-            <p>Ultra-high-field 3 Tesla magnetic resonance imaging with AI-assisted diagnostics and whisper-quiet operation.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4 fade-up d2">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&q=80" alt="Surgery"/>
-            <span class="equip-card-badge">Surgical</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>Robotic Surgery System</h5>
-            <p>Minimally invasive robotic platform offering surgeons enhanced precision, control, and 3D visualization.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4 fade-up d3">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80" alt="Monitor"/>
-            <span class="equip-card-badge">Monitoring</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>ICU Patient Monitor</h5>
-            <p>Multi-parameter critical care monitoring with real-time analytics, alarm intelligence, and EHR integration.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4 fade-up d1">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80" alt="CT"/>
-            <span class="equip-card-badge">Imaging</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>128-Slice CT Scanner</h5>
-            <p>High-resolution computed tomography with ultra-fast scanning speeds and low-dose radiation protocols.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4 fade-up d2">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=600&q=80" alt="Ultrasound"/>
-            <span class="equip-card-badge">Diagnostic</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>4D Ultrasound System</h5>
-            <p>Premium real-time 4D imaging with advanced transducer technology for obstetrics, cardiology, and more.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4 fade-up d3">
-        <div class="equip-card h-100">
-          <div class="equip-card-img">
-            <img src="https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?w=600&q=80" alt="Ventilator"/>
-            <span class="equip-card-badge">Critical Care</span>
-          </div>
-          <div class="equip-card-body">
-            <h5>Advanced Ventilator System</h5>
-            <p>High-performance ICU ventilator with intelligent modes, lung-protection protocols, and touchscreen control.</p>
-            <a href="equipment.html" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </div>
-      </div>
-
+    <!-- Filter tabs -->
+    <div class="home-equip-filter-wrap fade-up mb-4">
+      <div id="homeEquipFilter" class="home-equip-filter"></div>
     </div>
+
+    <!-- Dynamic equipment grid -->
+    <div class="row g-4" id="homeEquipGrid"></div>
 
     <div class="text-center mt-5 fade-up">
       <a href="equipment.html" class="btn-med" data-i18n="equip.btn">View All Equipment</a>
     </div>
 
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     CATEGORIES SECTION
+══════════════════════════════════════════════════ -->
+<section id="categories">
+  <div class="container">
+
+    <div class="text-center mb-5 fade-up">
+      <span class="section-label" data-i18n="cats.label">Our Specialties</span>
+      <h2 class="section-title" data-i18n="cats.title">Browse by <span>Category</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-desc mx-auto" data-i18n="cats.desc">
+        Six specialized medical categories — from diagnostic imaging to surgical systems.
+        Click any category to explore the full product range.
+      </p>
+    </div>
+
+    <!-- 6 Category cards — filled by JS -->
+    <div class="row g-4 mb-5" id="homeCatGrid"></div>
+
+    <!-- Category filter tabs for equipment preview below -->
+
+
+    <!-- Filter buttons -->
+
+    <!-- Equipment cards filtered by category -->
+
+   
   </div>
 </section>
 
@@ -360,10 +306,10 @@
   <div class="container">
 
     <div class="text-center mb-5 fade-up">
-      <span class="section-label">Latest News</span>
-      <h2 class="section-title">Medical <span>Industry</span> Updates</h2>
+      <span class="section-label" data-i18n="news.label">Latest News</span>
+      <h2 class="section-title" data-i18n="news.title">Medical <span>Industry</span> Updates</h2>
       <div class="section-line mx-auto"></div>
-      <p class="section-desc mx-auto" style="color:rgba(255,255,255,0.5)">
+      <p class="section-desc mx-auto" data-i18n="news.desc" style="color:rgba(255,255,255,0.5)">
         Stay informed with the latest product launches, clinical studies, and industry insights from AACMI and our global partners.
       </p>
     </div>
@@ -390,73 +336,16 @@
       </p>
     </div>
 
-    <!-- Partner Logos -->
-    <div class="row g-3 justify-content-center mb-5 fade-up">
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-heart-pulse"></i><span>PhilMed</span></div>
-      </div>
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-activity"></i><span>SiemCare</span></div>
-      </div>
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-hospital"></i><span>GEHealth</span></div>
-      </div>
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-capsule"></i><span>Medtrox</span></div>
-      </div>
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-bandaid"></i><span>BioSure</span></div>
-      </div>
-      <div class="col-6 col-md-4 col-lg-2">
-        <div class="partner-logo"><i class="bi bi-clipboard2-pulse"></i><span>NovaDx</span></div>
+    <!-- Infinite loop partner marquee -->
+    <div class="partner-marquee-wrapper fade-up mb-5">
+      <div class="partner-marquee" id="partnerMarquee">
+        <div class="partner-marquee-track" id="partnerTrack">
+          <!-- JS fills this -->
+        </div>
       </div>
     </div>
 
-    <!-- Testimonials -->
-    <div class="row g-4 fade-up">
-      <div class="col-md-4">
-        <div class="testimonial-card">
-          <blockquote data-i18n="test1.quote">
-            "AACMI transformed our radiology department. Their MRI installation and after-sales support have been exceptional."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">DR</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test1.name">Dr. Rania Hassan</div>
-              <div class="testimonial-role" data-i18n="test1.role">Chief Radiologist, Cairo Medical Center</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial-card">
-          <blockquote data-i18n="test2.quote">
-            "The team's clinical knowledge is unparalleled. They don't just sell equipment — they provide complete solutions."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">AM</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test2.name">Ahmed Mostafa</div>
-              <div class="testimonial-role" data-i18n="test2.role">Hospital Director, Delta Health Group</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="testimonial-card">
-          <blockquote data-i18n="test3.quote">
-            "Fast delivery, professional installation, and responsive support. AACMI is our only choice for medical technology."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">SA</div>
-            <div>
-              <div class="testimonial-name" data-i18n="test3.name">Dr. Sara Al-Amin</div>
-              <div class="testimonial-role" data-i18n="test3.role">ICU Director, National Hospital</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+
 
     <div class="text-center mt-5 fade-up">
       <a href="partners.html" class="btn-med" data-i18n="partners.btn">Meet All Partners</a>
@@ -546,6 +435,158 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/news.js"></script>
+<script src="assets/js/equipment-data.js"></script>
+<script src="assets/js/categories.js"></script>
+<script src="assets/js/partners.js"></script>
+
+
+<script>
+/* ══ HOME PAGE: Navbar dropdown + Equipment Filter + Partner Marquee ══════ */
+(function() {
+
+  /* ── Navbar dropdown ─────────────────────────────────────── */
+  function countCat(filterKey) {
+    if (!window.EQUIPMENT) return 0;
+    return filterKey === 'All' ? EQUIPMENT.length
+      : EQUIPMENT.filter(function(e){ return e.category === filterKey; }).length;
+  }
+
+  var ddGrid = document.getElementById('ddCatGrid');
+  if (ddGrid) {
+    ddGrid.innerHTML = CATEGORIES_DATA.map(function(cat) {
+      var c = countCat(cat.equipFilter);
+      var catName = window.currentLang === 'ar' ? cat.nameAr : cat.name;
+      var itemText = c === 1 ? window.translations[window.currentLang]['cats.item'] : window.translations[window.currentLang]['cats.items'];
+      return '<a class="cat-dd-item" href="equipment.html?cat=' + encodeURIComponent(cat.equipFilter) + '">'
+        + '<div class="cat-dd-icon"><img src="' + cat.image + '" alt="' + catName + '"/></div>'
+        + '<div><div class="cat-dd-name">' + catName + '</div>'
+        + '<div class="cat-dd-count">' + c + ' ' + itemText + '</div></div>'
+        + '</a>';
+    }).join('');
+  }
+
+  var navProd = document.getElementById('navProducts');
+  if (navProd) {
+    navProd.addEventListener('click', function(e) {
+      if (window.innerWidth <= 991) {
+        var toggle = e.target.closest('.nav-dropdown-toggle');
+        if (toggle) { e.preventDefault(); navProd.classList.toggle('open'); }
+      }
+    });
+  }
+
+  /* ── 6 Home category cards ──────────────────────────────── */
+  var homeCatGrid = document.getElementById('homeCatGrid');
+  if (homeCatGrid) {
+    homeCatGrid.innerHTML = CATEGORIES_DATA.map(function(cat, i) {
+      var c = countCat(cat.equipFilter);
+      var delay = ' d' + ((i % 3) + 1);
+      var catName = window.currentLang === 'ar' ? cat.nameAr : cat.name;
+      var productText = c === 1 ? window.translations[window.currentLang]['cats.product'] : window.translations[window.currentLang]['cats.products'];
+      return '<div class="col-6 col-md-4 col-lg-2 fade-up' + delay + '">'
+        + '<a class="cat-home-card" href="equipment.html?cat=' + encodeURIComponent(cat.equipFilter) + '" title="' + catName + '">'
+        + '<div class="cat-home-card-circle"></div>'
+        + '<div class="cat-home-card-overlay"></div>'
+        + '<div class="cat-home-card-content">'
+        + '<div class="cat-home-name">' + catName + '</div>'
+        + '<div class="cat-home-count">' + c + ' ' + productText + '</div>'
+        + '<div class="cat-home-arrow"><i class="bi bi-arrow-right"></i></div>'
+        + '</div>'
+        + '</a>'
+        + '</div>';
+    }).join('');
+  }
+
+  /* ── Equipment section filter + grid ────────────────────── */
+  var activeEquipCat = 'All';
+  var equipFilterBar = document.getElementById('homeEquipFilter');
+  var equipGrid = document.getElementById('homeEquipGrid');
+
+  if (equipFilterBar && equipGrid && typeof EQUIPMENT !== 'undefined') {
+    /* Build filter buttons: All + each unique category */
+    var cats = ['All'].concat(CATEGORIES_DATA.map(function(c){ return c.equipFilter; }));
+    equipFilterBar.innerHTML = cats.map(function(cat) {
+      var count = cat === 'All' ? EQUIPMENT.length : EQUIPMENT.filter(function(e){ return e.category === cat; }).length;
+      return '<button class="home-equip-btn' + (cat === 'All' ? ' active' : '') + '" data-cat="' + cat + '">'
+        + cat + ' <span class="home-equip-count">' + count + '</span></button>';
+    }).join('');
+
+    equipFilterBar.querySelectorAll('.home-equip-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        equipFilterBar.querySelectorAll('.home-equip-btn').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        activeEquipCat = btn.dataset.cat;
+        renderHomeEquip();
+      });
+    });
+
+    renderHomeEquip();
+  }
+
+  function renderHomeEquip() {
+    if (!equipGrid || typeof EQUIPMENT === 'undefined') return;
+    var filtered = activeEquipCat === 'All'
+      ? EQUIPMENT.slice(0, 6)
+      : EQUIPMENT.filter(function(e){ return e.category === activeEquipCat; }).slice(0, 6);
+
+    if (!filtered.length) {
+      equipGrid.innerHTML = '<div class="col-12 text-center py-5"><p style="color:var(--gray-mid)">No equipment in this category.</p></div>';
+      return;
+    }
+
+    equipGrid.innerHTML = filtered.map(function(e, i) {
+      var delay = 'd' + ((i % 3) + 1);
+      var viewDetails = window.translations[window.currentLang]['equip.viewDetails'];
+      var newText = window.translations[window.currentLang]['equip.new'];
+      return '<div class="col-md-6 col-lg-4 card-appear">'
+        + '<div class="equip-card h-100">'
+        + '<div class="equip-card-img">'
+        + '<img src="' + e.thumb + '" alt="' + e.name + '" loading="lazy"/>'
+        + '<span class="equip-card-badge">' + e.category + '</span>'
+        + (e.isNew ? '<span style="position:absolute;top:12px;right:12px;background:var(--gold);color:#1a1a1a;font-size:.58rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:2px;">' + newText + '</span>' : '')
+        + '</div>'
+        + '<div class="equip-card-body">'
+        + '<h5>' + e.name + '</h5>'
+        + '<p>' + (e.shortDesc || '').substring(0, 100) + '…</p>'
+        + '<a href="equipment-detail.html?id=' + e.id + '" class="equip-link">' + viewDetails + ' <i class="bi bi-arrow-right"></i></a>'
+        + '</div>'
+        + '</div>'
+        + '</div>';
+    }).join('');
+
+    setTimeout(function() {
+      equipGrid.querySelectorAll('.card-appear').forEach(function(el, i) {
+        setTimeout(function(){ el.classList.add('in'); }, i * 80);
+      });
+    }, 30);
+  }
+
+  /* ── Infinite loop partner marquee ─────────────────────── */
+  var track = document.getElementById('partnerTrack');
+  if (track && typeof PARTNERS !== 'undefined' && PARTNERS.length) {
+    /* Build one set of partner cards, then duplicate for seamless loop */
+    function buildItems(partners) {
+      return partners.map(function(p) {
+        return '<a href="partner-detail.html?id=' + p.id + '" class="partner-marquee-item">'
+          + '<div class="pmi-img-wrap"><img src="' + p.image + '" alt="' + p.name + '" loading="lazy"/></div>'
+          + '<div class="pmi-name">' + p.name + '</div>'
+          + '</a>';
+      }).join('');
+    }
+    /* Duplicate 3× so the loop never shows a gap */
+    track.innerHTML = buildItems(PARTNERS) + buildItems(PARTNERS) + buildItems(PARTNERS);
+
+    /* Pause on hover */
+    var marquee = document.getElementById('partnerMarquee');
+    if (marquee) {
+      marquee.addEventListener('mouseenter', function(){ track.style.animationPlayState = 'paused'; });
+      marquee.addEventListener('mouseleave', function(){ track.style.animationPlayState = 'running'; });
+    }
+  }
+
+})();
+</script>
+
 
 </body>
 </html>

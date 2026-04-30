@@ -25,13 +25,13 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <!-- Nav links -->
       <ul class="navbar-nav align-items-center gap-1 mx-auto">
-        <li><a class="nav-link" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="about.html">About</a></li>
-        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
-        <li><a class="nav-link" href="partners.html">Partners</a></li>
-        <li><a class="nav-link" href="news.html">News</a></li>
-        <li><a class="nav-link active" href="videos.html">Videos</a></li>
-        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a class="nav-link" href="equipment.html" data-i18n="nav.equipment">Equipment</a></li>
+        <li><a class="nav-link" href="partners.html" data-i18n="nav.partners">Partners</a></li>
+        <li><a class="nav-link" href="news.html" data-i18n="nav.news">News</a></li>
+        <li><a class="nav-link active" href="videos.html" data-i18n="nav.videos">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
       </ul>
       <!-- Separated controls -->
       <div class="nav-controls d-flex align-items-center gap-2">
@@ -102,30 +102,10 @@
           <div class="ed-tags" id="edTags"></div>
 
           <!-- Action buttons -->
-          <div class="ed-actions">
-            <a href="contact.html" class="btn-med">
-              <i class="bi bi-chat-dots me-2"></i>Request Demo
-            </a>
-            <a href="contact.html" class="btn-out" style="border-color:var(--teal);color:var(--teal);padding:13px 24px;">
-              <i class="bi bi-file-earmark-text me-2"></i>Get Quote
-            </a>
-            <a href="contact.html" class="btn-out" style="border-color:#dde5ef;color:var(--gray-mid);padding:13px 20px;">
-              <i class="bi bi-headset"></i>
-            </a>
-          </div>
+         
 
           <!-- Trust badges -->
-          <div style="display:flex;gap:16px;margin-top:24px;padding-top:22px;border-top:1px solid #e5edf5;flex-wrap:wrap;">
-            <div style="display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--gray-mid);">
-              <i class="bi bi-patch-check-fill" style="color:var(--teal)"></i>Authorized Distributor
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--gray-mid);">
-              <i class="bi bi-shield-check" style="color:var(--teal)"></i>Full Manufacturer Warranty
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--gray-mid);">
-              <i class="bi bi-tools" style="color:var(--teal)"></i>24/7 Technical Support
-            </div>
-          </div>
+       
 
         </div>
       </div>
@@ -138,12 +118,7 @@
         <button class="ed-tab-btn active" data-tab="tabDesc">
           <i class="bi bi-file-text me-2"></i>Description
         </button>
-        <button class="ed-tab-btn" data-tab="tabSpecs">
-          <i class="bi bi-list-columns me-2"></i>Full Specifications
-        </button>
-        <button class="ed-tab-btn" data-tab="tabDocs">
-          <i class="bi bi-download me-2"></i>Documents
-        </button>
+        
       </div>
 
       <!-- Description -->
@@ -154,41 +129,21 @@
           </div>
           <div class="col-lg-4">
             <div style="background:var(--gray-light);border-radius:10px;padding:28px;border-left:3px solid var(--teal);">
-              <div style="font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:14px;">Quick Info</div>
-              <div id="edSpecStrip2"></div>
+              <!-- <div style="font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:14px;">Quick Info</div> -->
+              <!-- <div id="edSpecStrip2"></div>
               <div style="margin-top:20px;padding-top:18px;border-top:1px solid #dde5ef;">
                 <a href="contact.html" class="btn-med" style="width:100%;display:block;text-align:center;">
                   <i class="bi bi-calendar-check me-2"></i>Book Installation Visit
                 </a>
-              </div>
+              </div> -->
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Full Specs -->
-      <div class="ed-tab-pane" id="tabSpecs">
-        <div id="edFullSpecs"></div>
-      </div>
+  
 
-      <!-- Documents -->
-      <div class="ed-tab-pane" id="tabDocs">
-        <div class="row">
-          <div class="col-lg-6">
-            <p style="color:var(--gray-mid);font-size:.9rem;margin-bottom:20px;">Download technical documentation, brochures, and compliance certificates for this product.</p>
-            <div id="edDocs"></div>
-          </div>
-          <div class="col-lg-6">
-            <div style="background:linear-gradient(135deg,var(--navy),#0d1e38);border-radius:10px;padding:32px;text-align:center;">
-              <i class="bi bi-headset" style="font-size:2.5rem;color:var(--gold);display:block;margin-bottom:16px;"></i>
-              <h5 style="color:#fff;font-family:'Cormorant Garamond',serif;font-size:1.5rem;margin-bottom:10px;">Need Technical Help?</h5>
-              <p style="color:rgba(255,255,255,.45);font-size:.88rem;line-height:1.7;margin-bottom:22px;">Our certified engineers are available 24/7 to answer technical questions, assist with installation planning, or schedule a product demonstration.</p>
-              <a href="contact.html" class="btn-med" style="display:inline-block;margin-bottom:10px;">Contact Support</a><br/>
-              <a href="tel:+201001234567" style="color:var(--gold);font-size:.85rem;text-decoration:none;"><i class="bi bi-telephone me-1"></i>+20 100 123 4567</a>
-            </div>
-          </div>
-        </div>
-      </div>
+   
 
     </div>
   </div>

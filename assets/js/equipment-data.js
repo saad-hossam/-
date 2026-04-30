@@ -1,5 +1,5 @@
 /* ============================================================
-   MedCore — equipment-data.js
+   aacmi — equipment-data.js
    Single source of truth for all equipment data
    ============================================================ */
 
@@ -94,7 +94,7 @@ const EQUIPMENT = [
     category: 'Ultrasound',
     isNew: false,
     tags: ['Imaging', 'Cardiology', 'OB/GYN', 'Vascular'],
-    thumb: 'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=600&q=80',
+    thumb: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000&q=80',
     images: [
       { src: 'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=1000&q=80', caption: 'EPIQ Elite — Main System' },
       { src: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1000&q=80', caption: 'Cardiac Imaging Mode' },
@@ -267,7 +267,7 @@ const EQUIPMENT = [
     category: 'Ultrasound',
     isNew: false,
     tags: ['Imaging', 'OB/GYN', 'Cardiology', 'Point-of-Care'],
-    thumb: 'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=600&q=80',
+    thumb: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000&q=80',
     images: [
       { src: 'https://images.unsplash.com/photo-1583912267550-d974498f9edd?w=1000&q=80', caption: 'DC-80 Expert — Main View' },
       { src: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1000&q=80', caption: 'Advanced Cardiac Imaging' },

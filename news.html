@@ -9,9 +9,12 @@
   <link rel="stylesheet" href="assets/css/main.css"/>
   <link rel="stylesheet" href="assets/css/theme.css"/>
   <link rel="stylesheet" href="assets/css/pages.css"/>
+    <link rel="stylesheet" href="assets/css/categories.css"/>
+  <link rel="stylesheet" href="assets/css/partners.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+
 </head>
 <body>
-
 <!-- ══════════════════════════════════════════════════
      NAVBAR
 ══════════════════════════════════════════════════ -->
@@ -25,13 +28,25 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <!-- Nav links -->
       <ul class="navbar-nav align-items-center gap-1 mx-auto">
-        <li><a class="nav-link" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="about.html">About</a></li>
-        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
-        <li><a class="nav-link" href="partners.html">Partners</a></li>
-        <li><a class="nav-link" href="news.html">News</a></li>
-        <li><a class="nav-link active" href="videos.html">Videos</a></li>
-        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li><a class="nav-link active" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+        <!-- Products + Categories dropdown -->
+        <li class="nav-dropdown" id="navProducts">
+          <a class="nav-link nav-dropdown-toggle" href="categories.html" data-i18n="nav.products">
+            Products <i class="bi bi-chevron-down dd-caret"></i>
+          </a>
+          <div class="cat-dropdown" id="catDropdown">
+            <div class="cat-dropdown-grid" id="ddCatGrid">
+              <!-- filled by JS -->
+            </div>
+            <div class="cat-dropdown-footer">
+              <a href="categories.html" data-i18n="nav.categories">View All Categories <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav-link" href="partners.html" data-i18n="nav.partners">Partners</a></li>
+        <li><a class="nav-link" href="news.html" data-i18n="nav.news">News</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
       </ul>
       <!-- Separated controls -->
       <div class="nav-controls d-flex align-items-center gap-2">
@@ -52,8 +67,8 @@
   <div class="container">
     <div class="ph-inner col-lg-7">
       <div class="ph-eyebrow"><span>News & Insights</span></div>
-      <h1>Medical Industry <em>Updates</em></h1>
-      <p>Product launches, clinical studies, partnership announcements, and industry analysis from AACMI and our global network.</p>
+      <h1 data-i18n="news.title">Medical Industry <em>Updates</em></h1>
+      <p data-i18n="news.desc">Product launches, clinical studies, partnership announcements, and industry analysis from AACMI and our global network.</p>
     </div>
   </div>
 </div>
@@ -62,11 +77,10 @@
 <div class="filter-bar-sticky">
   <div class="container">
     <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
-      <div class="ftabs" id="newsFilterBar"></div>
       <div class="d-flex align-items-center gap-3">
         <div class="page-search">
           <i class="bi bi-search"></i>
-          <input type="text" id="newsSearch" placeholder="Search articles…"/>
+          <input type="text" id="newsSearch" data-i18n-placeholder="news.search.placeholder" placeholder="Search articles…"/>
         </div>
         <div class="results-meta" id="newsCount"></div>
       </div>
@@ -82,7 +96,10 @@
     <div class="mb-5" id="newsFeaturedRow"></div>
 
     <!-- Grid -->
-    <div class="row g-4" id="newsGrid"></div>
+    <div class="row g-4" id="newsGrid">
+            <div class="ftabs" id="newsFilterBar"></div>
+
+    </div>
 
     <!-- Pagination -->
     <div class="page-pager" id="newsPager"></div>
@@ -97,10 +114,10 @@
       <div class="col-lg-6">
         <div style="display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;">
           <div style="width:24px;height:1.5px;background:var(--gold)"></div>
-          <span style="font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)">Newsletter</span>
+          <span style="font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)" data-i18n="news.newsletter.label">Newsletter</span>
         </div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.6rem);color:#fff;margin-bottom:10px;">Stay Ahead of the Curve</h2>
-        <p style="color:rgba(255,255,255,.45);font-size:.95rem;line-height:1.8;margin:0;">Get the latest medical technology news, product launches, and clinical insights delivered to your inbox every two weeks.</p>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.6rem);color:#fff;margin-bottom:10px;" data-i18n="news.newsletter.title">Stay Ahead of the Curve</h2>
+        <p style="color:rgba(255,255,255,.45);font-size:.95rem;line-height:1.8;margin:0;" data-i18n="news.newsletter.desc">Get the latest medical technology news, product launches, and clinical insights delivered to your inbox every two weeks.</p>
       </div>
       <div class="col-lg-6">
         <div style="display:flex;gap:0;max-width:460px;">
@@ -211,7 +228,7 @@ function getFiltered(){
 }
 
 function renderFeatured(art){
-  if(!art) return;
+  if(art) return;
   document.getElementById('newsFeaturedRow').innerHTML = `
     <a href="news-detail.html?id=${art.id}" class="ncard-featured">
       <div class="nf-img">

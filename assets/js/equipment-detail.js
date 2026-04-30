@@ -1,5 +1,5 @@
 /* ============================================================
-   MedCore — equipment-detail.js
+   aacmi — equipment-detail.js
    Equipment detail page logic
    ============================================================ */
 
@@ -14,7 +14,7 @@
   }
 
   /* ── SET BASIC INFO ──────────────────────────────────────── */
-  document.title = `${item.name} — MedCore`;
+  document.title = `${item.name} — aacmi`;
   document.getElementById('edCategoryBc').textContent  = item.category;
   document.getElementById('edNameBc').textContent      = item.name;
   document.getElementById('edCategory').textContent    = item.category;

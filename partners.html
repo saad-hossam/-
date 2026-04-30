@@ -9,6 +9,9 @@
   <link rel="stylesheet" href="assets/css/main.css"/>
   <link rel="stylesheet" href="assets/css/theme.css"/>
   <link rel="stylesheet" href="assets/css/partners.css"/>
+    <link rel="stylesheet" href="assets/css/categories.css"/>
+  <link rel="stylesheet" href="assets/css/pages.css"/>
+
 </head>
 <body>
 
@@ -25,13 +28,26 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <!-- Nav links -->
       <ul class="navbar-nav align-items-center gap-1 mx-auto">
-        <li><a class="nav-link" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="about.html">About</a></li>
-        <li><a class="nav-link" href="equipment.html">Equipment</a></li>
-        <li><a class="nav-link" href="partners.html">Partners</a></li>
-        <li><a class="nav-link" href="news.html">News</a></li>
-        <li><a class="nav-link active" href="videos.html">Videos</a></li>
-        <li><a class="nav-link nav-cta ms-2" href="contact.html">Contact Us</a></li>
+        <li><a class="nav-link active" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+        <!-- Products + Categories dropdown -->
+        <li class="nav-dropdown" id="navProducts">
+          <a class="nav-link nav-dropdown-toggle" href="categories.html" data-i18n="nav.products">
+            Products <i class="bi bi-chevron-down dd-caret"></i>
+          </a>
+          <div class="cat-dropdown" id="catDropdown">
+            <div class="cat-dropdown-grid" id="ddCatGrid">
+              <!-- filled by JS -->
+            </div>
+            <div class="cat-dropdown-footer">
+              <a href="categories.html" data-i18n="nav.categories">View All Categories <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav-link" href="partners.html" data-i18n="nav.partners">Partners</a></li>
+        <li><a class="nav-link" href="news.html" data-i18n="nav.news">News</a></li>
+        <li><a class="nav-link" href="videos.html" data-i18n="nav.videos">Videos</a></li>
+        <li><a class="nav-link nav-cta ms-2" href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
       </ul>
       <!-- Separated controls -->
       <div class="nav-controls d-flex align-items-center gap-2">
@@ -41,6 +57,7 @@
     </div>
   </div>
 </nav>
+
 
 <!-- ══ PAGE HERO ════════════════════════════════════════════════ -->
 <div style="margin-top:70px; background:var(--navy); position:relative; overflow:hidden; padding:90px 0 80px;">
@@ -58,127 +75,36 @@
       <!-- eyebrow -->
       <div style="display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;">
         <div style="width:36px;height:1.5px;background:var(--gold);"></div>
-        <span style="font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);">Our Network</span>
+        <span style="font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);" data-i18n="partners.label">Our Network</span>
       </div>
-      <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.5vw,4.6rem);font-weight:700;color:#fff;line-height:1.1;margin-bottom:18px;">
+      <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.5vw,4.6rem);font-weight:700;color:#fff;line-height:1.1;margin-bottom:18px;" data-i18n="partners.title">
         Global Partners, <br/><em style="color:var(--gold);font-style:italic;">Local Excellence</em>
       </h1>
-      <p style="color:rgba(255,255,255,.5);font-size:1rem;max-width:560px;line-height:1.85;margin-bottom:44px;">
+      <p style="color:rgba(255,255,255,.5);font-size:1rem;max-width:560px;line-height:1.85;margin-bottom:44px;" data-i18n="partners.desc">
         AACMI holds authorized distribution agreements with the world's leading medical technology manufacturers. Every partnership is built on shared values: clinical precision, innovation, and unwavering commitment to patient outcomes.
       </p>
       <!-- stat row -->
-      <div style="display:flex;gap:44px;flex-wrap:wrap;padding-top:32px;border-top:1px solid rgba(255,255,255,.08);">
-        <div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:#fff;line-height:1;">40<em style="font-style:normal;color:var(--gold);font-size:1.4rem;">+</em></div>
-          <div style="font-size:.7rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:5px;">Global Partners</div>
-        </div>
-        <div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:#fff;line-height:1;">18<em style="font-style:normal;color:var(--gold);font-size:1.4rem;">+</em></div>
-          <div style="font-size:.7rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:5px;">Countries Covered</div>
-        </div>
-        <div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:#fff;line-height:1;">25<em style="font-style:normal;color:var(--gold);font-size:1.4rem;">yr</em></div>
-          <div style="font-size:.7rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:5px;">Longest Partnership</div>
-        </div>
-      </div>
+      
     </div>
   </div>
 </div>
 
-<!-- ══ STATS STRIP ══════════════════════════════════════════════ -->
-<div class="p-stats-strip">
-  <div class="row g-0">
-    <div class="col-6 col-md-3 p-stat-item">
-      <div class="p-stat-num">40<sup>+</sup></div>
-      <div class="p-stat-lbl">Partner Brands</div>
-    </div>
-    <div class="col-6 col-md-3 p-stat-item">
-      <div class="p-stat-num">120<sup>+</sup></div>
-      <div class="p-stat-lbl">Product Lines</div>
-    </div>
-    <div class="col-6 col-md-3 p-stat-item">
-      <div class="p-stat-num">6</div>
-      <div class="p-stat-lbl">Continents</div>
-    </div>
-    <div class="col-6 col-md-3 p-stat-item">
-      <div class="p-stat-num">100<sup>%</sup></div>
-      <div class="p-stat-lbl">Authorized Distributors</div>
-    </div>
-  </div>
-</div>
 
 <!-- ══ FILTER BAR ══════════════════════════════════════════════ -->
-<div class="filter-bar">
-  <div class="container">
-    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
-      <div class="filter-tabs" id="filterBar">
-        <!-- JS renders tabs -->
-      </div>
-      <div style="font-size:.82rem;color:var(--gray-mid);">
-        Showing <strong id="partnerCount" style="color:var(--navy);">8</strong> partners
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ══ PARTNERS GRID ═══════════════════════════════════════════ -->
 <section class="featured-section">
   <div class="container">
     <div class="row g-4" id="partnersGrid">
       <!-- JS renders cards -->
+        <div class="filter-tabs" id="filterBar">
+        <!-- JS renders tabs -->
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ══ WHY SECTION ═════════════════════════════════════════════ -->
-<section class="why-section">
-  <div class="container">
-    <div class="text-center mb-5 fade-up">
-      <span class="section-label">Why AACMI</span>
-      <h2 class="section-title">Why Partners <span>Choose Us</span></h2>
-      <div class="section-line mx-auto"></div>
-      <p class="section-desc mx-auto" style="max-width:520px;">We are more than a distributor. We are a clinical and technical extension of every manufacturer we represent.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-3 fade-up d1">
-        <div class="why-item">
-          <div class="why-icon"><i class="bi bi-geo-alt"></i></div>
-          <div class="why-text">
-            <h5>Deep Regional Presence</h5>
-            <p>Offices, engineers, and spare-parts inventory across 18 countries for fast, local response.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 fade-up d2">
-        <div class="why-item">
-          <div class="why-icon"><i class="bi bi-award"></i></div>
-          <div class="why-text">
-            <h5>Manufacturer Certified</h5>
-            <p>Our engineers hold direct certifications from every manufacturer we represent — not just generic training.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 fade-up d3">
-        <div class="why-item">
-          <div class="why-icon"><i class="bi bi-graph-up-arrow"></i></div>
-          <div class="why-text">
-            <h5>Proven Market Growth</h5>
-            <p>Every partner brand we represent has grown market share in the region within 3 years of partnership.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 fade-up d4">
-        <div class="why-item">
-          <div class="why-icon"><i class="bi bi-headset"></i></div>
-          <div class="why-text">
-            <h5>24/7 Service Network</h5>
-            <p>Around-the-clock technical support with guaranteed response times for every installation.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ══ BECOME A PARTNER CTA ════════════════════════════════════ -->
 <div class="partner-cta">
@@ -265,6 +191,209 @@
 <script src="assets/js/theme.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/news.js"></script>
+<script src="assets/js/equipment-data.js"></script>
+<script src="assets/js/categories.js"></script>
 <script src="assets/js/partners.js"></script>
+
+
+<script>
+/* ── CATEGORIES + EQUIPMENT FILTER on Home ─────────────────── */
+(function() {
+
+  var activeCat = 'All';
+
+  /* count equipment per filter key */
+  function countCat(filterKey) {
+    if (!window.EQUIPMENT) return 0;
+    return filterKey === 'All'
+      ? EQUIPMENT.length
+      : EQUIPMENT.filter(function(e){ return e.category === filterKey; }).length;
+  }
+
+  /* ── Navbar dropdown ────────────────────────────────────── */
+  var ddGrid = document.getElementById('ddCatGrid');
+  if (ddGrid) {
+    ddGrid.innerHTML = CATEGORIES_DATA.map(function(cat) {
+      var c = countCat(cat.equipFilter);
+      return '<a class="cat-dd-item" href="equipment.html?cat=' + encodeURIComponent(cat.equipFilter) + '">'
+        + '<div class="cat-dd-icon"><img src="' + cat.image + '" alt="' + cat.name + '"/></div>'
+        + '<div><div class="cat-dd-name">' + cat.name + '</div>'
+        + '<div class="cat-dd-count">' + c + ' item' + (c!==1?'s':'') + '</div></div>'
+        + '</a>';
+    }).join('');
+  }
+
+  /* Mobile dropdown toggle */
+  var navProd = document.getElementById('navProducts');
+  if (navProd) {
+    navProd.addEventListener('click', function(e) {
+      if (window.innerWidth <= 991) {
+        var toggle = e.target.closest('.nav-dropdown-toggle');
+        if (toggle) { e.preventDefault(); navProd.classList.toggle('open'); }
+      }
+    });
+  }
+
+  /* ── 6 Home category cards ──────────────────────────────── */
+  var homeCatGrid = document.getElementById('homeCatGrid');
+  if (homeCatGrid) {
+    homeCatGrid.innerHTML = CATEGORIES_DATA.map(function(cat, i) {
+      var c = countCat(cat.equipFilter);
+      var delay = ' d' + ((i % 3) + 1);
+      return '<div class="col-6 col-md-4 col-lg-2 fade-up' + delay + '">'
+        + '<a class="cat-home-card" href="equipment.html?cat=' + encodeURIComponent(cat.equipFilter) + '" title="' + cat.name + '">'
+        + '<div class="cat-home-card-circle"></div>'
+        + '<div class="cat-home-card-overlay"></div>'
+        + '<div class="cat-home-card-content">'
+        // + '<div class="cat-home-icon"><img src="' + cat.image + '" alt="' + cat.name + '"/></div>'
+        + '<div class="cat-home-name">' + cat.name + '</div>'
+        + '<div class="cat-home-count">' + c + ' product' + (c!==1?'s':'') + '</div>'
+        + '<div class="cat-home-arrow"><i class="bi bi-arrow-right"></i></div>'
+        + '</div>'
+        + '</a>'
+        + '</div>';
+    }).join('');
+  }
+
+  /* ── Filter tabs ────────────────────────────────────────── */
+  var filterRow = document.getElementById('homeCatFilter');
+  if (filterRow) {
+    var allBtn = '<button class="cat-filter-btn active" data-filter="All">'
+      + '<span class="cbtn-ico" style="background:rgba(139,30,45,0.1)">'
+      + '<i class="bi bi-grid-3x3-gap" style="font-size:.7rem;color:#8b1e2d"></i>'
+      + '</span> All</button>';
+    var catBtns = CATEGORIES_DATA.map(function(cat) {
+      return '<button class="cat-filter-btn" data-filter="' + cat.equipFilter + '">'
+        + '<span class="cbtn-ico"><img src="' + cat.image + '" alt=""/></span> '
+        + cat.name + '</button>';
+    }).join('');
+    filterRow.innerHTML = allBtn + catBtns;
+
+    filterRow.querySelectorAll('.cat-filter-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        filterRow.querySelectorAll('.cat-filter-btn').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        activeCat = btn.dataset.filter;
+        renderEquip();
+      });
+    });
+  }
+
+  /* ── Equipment preview (3 items) ────────────────────────── */
+  function renderEquip() {
+    var container = document.getElementById('homeCatEquip');
+    if (!container || !window.EQUIPMENT) return;
+
+    var filtered = activeCat === 'All'
+      ? EQUIPMENT.slice(0, 6)
+      : EQUIPMENT.filter(function(e){ return e.category === activeCat; }).slice(0, 6);
+
+    if (!filtered.length) {
+      container.innerHTML = '<div class="col-12 text-center py-5">'
+        + '<p style="color:var(--gray-mid)">No equipment found in this category.</p></div>';
+      return;
+    }
+
+    container.innerHTML = filtered.map(function(e, i) {
+      return '<div class="col-md-6 col-lg-4 card-appear">'
+        + '<div class="equip-card h-100">'
+        + '<div class="equip-card-img">'
+        + '<img src="' + e.thumb + '" alt="' + e.name + '"/>'
+        + '<span class="equip-card-badge">' + e.category + '</span>'
+        + (e.isNew ? '<span style="position:absolute;top:12px;right:12px;background:var(--gold);color:#1a1a1a;font-size:.58rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:2px;">NEW</span>' : '')
+        + '</div>'
+        + '<div class="equip-card-body">'
+        + '<h5>' + e.name + '</h5>'
+        + '<p>' + (e.shortDesc || '').substring(0, 100) + '…</p>'
+        + '<a href="equipment-detail.html?id=' + e.id + '" class="equip-link">View Details <i class="bi bi-arrow-right"></i></a>'
+        + '</div>'
+        + '</div>'
+        + '</div>';
+    }).join('');
+
+    /* stagger animation */
+    setTimeout(function() {
+      container.querySelectorAll('.card-appear').forEach(function(el, i) {
+        setTimeout(function(){ el.classList.add('in'); }, i * 80);
+      });
+    }, 30);
+  }
+
+  renderEquip();
+
+})();
+</script>
+
+<script>
+/* ── Featured partner carousel (4 items per slide, scrolls every 1 second) ─ */
+(function() {
+  var partnerCarouselInner = document.getElementById('homePartnerCarouselInner');
+  if (partnerCarouselInner && window.PARTNERS) {
+    var partners = PARTNERS.length > 0 ? PARTNERS : [];
+    var itemsPerSlide = 4;
+    var slides = [];
+    
+    /* Group partners into slides of 4 */
+    for (var i = 0; i < partners.length; i += itemsPerSlide) {
+      var slidePartners = partners.slice(i, i + itemsPerSlide);
+      slides.push(slidePartners);
+    }
+    
+    /* If only one slide, duplicate it for continuous scrolling */
+    if (slides.length === 1) {
+      slides.push(slides[0]);
+    }
+    
+    /* Create carousel items with 4 partners each */
+    partnerCarouselInner.innerHTML = slides.map(function(slidePartners, slideIdx) {
+      var itemsHtml = slidePartners.map(function(p) {
+        return '<div class="partner-slide-item">' +
+          '<img src="' + p.image + '" alt="' + p.name + '" class="partner-slide-img" />' +
+          '<div class="partner-slide-name">' + p.name + '</div>' +
+          '<a href="partner-detail.html?id=' + p.id + '" class="btn btn-med mt-2">View</a>' +
+        '</div>';
+      }).join('');
+      
+      return '<div class="carousel-item ' + (slideIdx === 0 ? 'active' : '') + '">' +
+        '<div class="partner-slide-group">' +
+          itemsHtml +
+        '</div>' +
+      '</div>';
+    }).join('');
+    
+    /* Reinitialize Bootstrap carousel after content is added */
+    var carouselEl = document.getElementById('homePartnerCarousel');
+    if (carouselEl) {
+      new bootstrap.Carousel(carouselEl);
+    }
+  }
+})();
+</script>
+<script src="assets/js/partners.js"></script>
+<script>
+(function(){
+  var ddGrid = document.getElementById('ddCatGrid');
+  if (ddGrid && window.CATEGORIES_DATA && window.EQUIPMENT) {
+    ddGrid.innerHTML = CATEGORIES_DATA.map(function(cat) {
+      var count = EQUIPMENT.filter(function(e){ return e.category === cat.equipFilter; }).length;
+      return '<a class="cat-dd-item" href="equipment.html?cat=' + encodeURIComponent(cat.equipFilter) + '">' +
+        '<div class="cat-dd-icon"><img src="' + cat.image + '" alt="' + cat.name + '"/></div>' +
+        '<div><div class="cat-dd-name">' + cat.name + '</div>' +
+        '<div class="cat-dd-count">' + count + ' item' + (count !== 1 ? 's' : '') + '</div></div>' +
+      '</a>';
+    }).join('');
+  }
+  var navProd = document.getElementById('navProducts');
+  if (navProd) {
+    navProd.addEventListener('click', function(e) {
+      if (window.innerWidth <= 991) {
+        var toggle = e.target.closest('.nav-dropdown-toggle');
+        if (toggle) { e.preventDefault(); navProd.classList.toggle('open'); }
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>
